@@ -268,6 +268,56 @@ def basis_reference_lines(root: Path, status: dict, as_of: str, ew: Line) -> lis
         return [unavailable + "（参考文件未通过校验）"]
 
 
+def challenger_lines(root, status, as_of, ew):
+    step = next((s for s in (status.get("steps") or []) if isinstance(s, dict) and s.get("step") == "futures_challengers"), None)
+    if step is None:
+        return []
+    labels = {"efficiency": "IF 路径效率", "earnings": "共同盈利修订"}
+    missing = [name + "｜缺报" for name in labels.values()]
+    try:
+        if step.get("status") != "OK" or ew.last_date != as_of:
+            return missing
+        path = root / "output" / "reference" / "futures_challengers" / (as_of + ".json")
+        row = json.loads(path.read_text())
+        score = float(ew.value)
+        direction = int(score > 0) - int(score < 0)
+        if (row["date"] != as_of or row["ew_score"] != score or row["incumbent"] != direction
+                or date.fromisoformat(row["fill"]) <= date.fromisoformat(as_of)):
+            return missing
+    except (KeyError, OSError, TypeError, ValueError):
+        return missing
+    positions = {1: "满多", 0: "空仓", -0.5: "半空", -1: "满空"}
+    lines = [f"【股指挑战者】{row['fill']} 收盘模拟目标｜现役 {positions[direction]}"]
+    for key, label in labels.items():
+        try:
+            item = row[key]
+            if "error" in item:
+                lines.append(f"{label}｜缺报（{item['error']}）")
+                continue
+            value, threshold = item["value"], item["threshold"]
+            if not all(math.isfinite(v) for v in (threshold, value)):
+                raise ValueError
+            cut = value >= threshold if key == "efficiency" else value > 0
+            expected = -0.5 if direction == -1 and cut else direction
+            if item["cut"] != cut or item["target"] != expected:
+                raise ValueError
+            if key == "efficiency":
+                if not 0 <= min(value, threshold) <= max(value, threshold) <= 1.000000000001:
+                    raise ValueError
+                detail = f"{value:.4f}／中位 {threshold:.4f}"
+            else:
+                snapshot, due = date.fromisoformat(item["snapshot"]), date.fromisoformat(item["expected"])
+                if threshold != 0 or not snapshot <= due <= date.fromisoformat(as_of) or item["delayed"] != (snapshot < due):
+                    raise ValueError
+                detail = f"{value:+.4f}（快照 {snapshot}）"
+                if snapshot < due:
+                    detail += f"｜应到 {due} 暂缺，沿用上期"
+            lines.append(f"{label}｜{detail}｜目标 {positions[expected]}")
+        except (KeyError, TypeError, ValueError):
+            lines.append(label + "｜缺报（记录校验失败）")
+    return lines
+
+
 def compose_message(root: Path, status: dict, *, today: str) -> tuple[str, str]:
     """-> (消息正文, 信号日)。推送对象未经护栏担保则 raise Refused。"""
     pools, others = collect_lines(root)
@@ -278,11 +328,13 @@ def compose_message(root: Path, status: dict, *, today: str) -> tuple[str, str]:
         head += f"（今天 {_short(today, as_of)}）"
     lines = [head + "｜链路 OK"]
     lines += [f"【{pool}】{describe_pool(root, line, as_of)}" for pool, line in pools]
+    ew = next((line for pool, line in pools if pool == "期货池"), None)
+    if ew:
+        lines.extend(challenger_lines(root, status, as_of, ew))
     lines.append("两池开平仓与连续天数按标准风格历史信号计算。")
     lines.append("【其余生产线·参考】")
     lines += [f"  {describe(line, as_of)}" for line in others]
     health = health_lines(status)
-    ew = next((line for pool, line in pools if pool == "期货池"), None)
     reference = basis_reference_lines(root, status, as_of, ew) if ew else []
     if reference:
         # Preserve the holdings and all health warnings when the channel is near its byte limit.

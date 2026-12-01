@@ -374,6 +374,14 @@ else
   record_step "basis_reference" "UNAVAILABLE" "$((SECONDS - basis_t0))" "${basis_reason}"
 fi
 
+challenger_t0=${SECONDS}
+if OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 timeout -k 5 150 "${PYTHON}" -B -m signals.futures_challengers; then
+  record_step "futures_challengers" "OK" "$((SECONDS - challenger_t0))"
+else
+  log "股指挑战者计算未完成；继续发送现役仓位与缺报提示"
+  record_step "futures_challengers" "UNAVAILABLE" "$((SECONDS - challenger_t0))"
+fi
+
 # ── 步骤 7：新鲜度护栏 + 状态文件 ────────────────────────────────────────────
 log "▶ freshness_guard: check_freshness.py --max-lag ${MAX_LAG}"
 guard_t0=${SECONDS}; guard_rc=0
