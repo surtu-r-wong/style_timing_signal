@@ -115,7 +115,7 @@ def market_frame(prices, sessions):
                          "realized": vol5.shift(-6)})
 
 
-def load_market(asof):
+def load_spot_panel(asof):
     start = pd.Timestamp("2025-09-01")
     end = asof.tz_localize(None).normalize()
     through = end if asof >= close_time(end) else end - pd.Timedelta(days=1)
@@ -137,7 +137,12 @@ def load_market(asof):
     sessions = pd.DatetimeIndex(cal.loc[cal.open, "date"])
     quotes.date = pd.to_datetime(quotes.date)
     prices = quotes.pivot(index="date", columns="code", values="close").reindex(columns=CODES)
-    return market_frame(prices, sessions)
+    return prices.reindex(sessions)
+
+
+def load_market(asof):
+    prices = load_spot_panel(asof)
+    return market_frame(prices, prices.index)
 
 
 def freeze(out, market):
