@@ -1,0 +1,11 @@
+[Unit]
+Description=Capture forum volatility forecasts at Shanghai close of day and retry the next morning
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 18:30:00 Asia/Shanghai
+OnCalendar=Mon..Fri *-*-* 09:45:00 Asia/Shanghai
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target
