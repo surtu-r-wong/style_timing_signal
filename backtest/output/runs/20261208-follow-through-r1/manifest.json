@@ -1,0 +1,80 @@
+{
+  "artifacts": [
+    {
+      "path": "inputs/bars.csv",
+      "sha256": "6e79e719162decc4bb3ba12baf9ba2b7a656ce9f9b6295fda6fd1ecb31a98539",
+      "size": 686057
+    },
+    {
+      "path": "inputs/calendar.csv",
+      "sha256": "9336bfb532050cf75449b8604f4b5788b67a1c6dca62c3b0ba4d92c018c4af70",
+      "size": 83160
+    },
+    {
+      "path": "inputs/counts.csv",
+      "sha256": "9f8b322eab16ae719a44ccf29a11ab8a965da65ac0c98acd31bde08a64a8014c",
+      "size": 175973
+    },
+    {
+      "path": "inputs/follow_through.py",
+      "sha256": "341034885f7aacd62ccebe95f18dade102d342ae5024128b5bc654d8796be4e4",
+      "size": 13776
+    },
+    {
+      "path": "inputs/follow_through_inputs.py",
+      "sha256": "2d8dee22f706657ac642a4cdda3ca5cf0a61f15fd42681d3fdbda03a71d45f4c",
+      "size": 4817
+    },
+    {
+      "path": "inputs/pilot.csv",
+      "sha256": "fc06cf1731bbf0325ddb671dd28fc85ec92cf1c777997ccf538d0edc128bf5e2",
+      "size": 148042
+    },
+    {
+      "path": "inputs/plan.md",
+      "sha256": "ce95d3661e57fdd4432ef9ecfdeb4056d48187ee0eafcac8f1f32466dce76243",
+      "size": 5355
+    },
+    {
+      "path": "inputs/snapshot.json",
+      "sha256": "f5805e0c1fd044273b3ba8170629d049e8d12055e5957cc70ead51868f928ad4",
+      "size": 409
+    },
+    {
+      "path": "inputs/test_follow_through.py",
+      "sha256": "f1f9745e7c84225b8996d17b2b5353219934b9a9a45f975cd678d67e54f51a4c",
+      "size": 3697
+    },
+    {
+      "path": "logs/checks.json",
+      "sha256": "32246267d87afc440dbecfb8f3593130744e80abb194d4b581a2a03bc27e45d9",
+      "size": 555
+    },
+    {
+      "path": "outputs/breadth_daily.csv",
+      "sha256": "2769f27203f9848ec92b454c2df83d69b48e1a878b0d8609f5eabeaadef9ca07",
+      "size": 405060
+    },
+    {
+      "path": "outputs/coverage.csv",
+      "sha256": "5ba8827e93178f5d309d967d16c7ad6efe022cc94caf30c3c31ad156f7e4f939",
+      "size": 128983
+    },
+    {
+      "path": "outputs/events.csv",
+      "sha256": "f344b00199e8b2c4a9f7e4bc69fee949d0c8886b0d87a6218256074846265540",
+      "size": 37025
+    },
+    {
+      "path": "outputs/paired_events.csv",
+      "sha256": "45d1240a3458208a3b159813d07837668dcacc5335c67c97c79b94d93dc6662a",
+      "size": 11257
+    },
+    {
+      "path": "outputs/summary.csv",
+      "sha256": "830aec66daeee9c3eda6635395faa71c9686af8c044761b054faad40facf4142",
+      "size": 3335
+    }
+  ],
+  "status": "complete"
+}

@@ -1,0 +1,18 @@
+{
+  "transaction_time": "2026-12-09T10:49:15.364785+08:00",
+  "read_only": true,
+  "start": "2014-01-02",
+  "end": "2026-12-08",
+  "warmup": "2013-01-01",
+  "codes": [
+    "000300.SH",
+    "000905.SH",
+    "000852.SH"
+  ],
+  "sources": [
+    "stock_selector.index_daily",
+    "stock_selector.stock_daily_price",
+    "public.trading_calendar.sfe"
+  ],
+  "historical_vintage": "retrospective single snapshot"
+}

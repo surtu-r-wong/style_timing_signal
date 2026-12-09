@@ -1,0 +1,32 @@
+{
+  "pilot_counts": [
+    9,
+    5,
+    9,
+    4,
+    5
+  ],
+  "pg_matches_wind_pilot": true,
+  "pilot_bars": 1712,
+  "sessions": 3144,
+  "date_range": [
+    "2014-01-02",
+    "2026-12-08"
+  ],
+  "invalid_index_days": {
+    "000300.SH": 0,
+    "000905.SH": 0,
+    "000852.SH": 0
+  },
+  "invalid_breadth_days": 4,
+  "calendar_open_days": 3144,
+  "stock_only_closed_dates": [],
+  "index_session_disagreements": {
+    "000300.SH": 0,
+    "000905.SH": 0,
+    "000852.SH": 0
+  },
+  "holdout_windows": 16,
+  "qualified_indices": [],
+  "proceed_to_etf": false
+}
