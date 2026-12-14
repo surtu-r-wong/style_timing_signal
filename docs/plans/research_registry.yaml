@@ -2100,3 +2100,22 @@ studies:
       evidence: [docs/plans/2026-12-13-industry-five-day-results.md, backtest/output/runs/20261213-industry-five-day-r1/manifest.json]
     supersedes: []
     depends_on: [industry-relief-path-2026-12-13]
+
+  - id: index-rebalance-2026-12-14
+    title: 500 与 1000 调样对两池和行业择时的影响
+    family: market-regime
+    status: research_only
+    outcome: descriptive
+    evidence_level: exploratory
+    scope: 2015-04-16 至 2026-12-08，每次定期调样延后一轮，固定原信号与交易路径。另查期中名单、两池行业网格和四条行业观察。
+    claim: 定期换股对 500、1000 的年化影响估计为 −0.15、−0.75 个百分点，对现货 slope20、期货等权为 −0.22、−0.14。两池各 590 个行业配置在各自全期内均未改变相对现役的夏普胜负。
+    non_claims: [未重建信号输入指数自身的调样。期货保持原基差和成本，延后情景不能作为可交易合约业绩。]
+    caveats: [月底权重倒推只用于事后归因。分段胜负可变，2024 年以来期货等权受益约 0.85 个百分点。全期方向对留任者权重口径敏感。]
+    reopen_condition: 新增定期调整或取得逐日指数股本和权重后重新核对，不据此改变生产或前向观察。
+    production: {affects: false, role: research_only}
+    documents:
+      spec: [docs/plans/2026-12-14-index-rebalance.md]
+      report: [docs/plans/2026-12-14-index-rebalance-results.md]
+      evidence: [docs/plans/2026-12-14-index-rebalance-results.md, backtest/output/runs/20261214-index-rebalance-r1/manifest.json]
+    supersedes: []
+    depends_on: [industry-five-day-2026-12-13]

@@ -1,0 +1,666 @@
+{
+  "inputs": [
+    {
+      "path": "inputs/actions.parquet",
+      "sha256": "1cfaf3d6ba4619cf2897c2908fed1285d63db94ece2ac783389aa103f182dc2f",
+      "size": 262193
+    },
+    {
+      "path": "inputs/exits.parquet",
+      "sha256": "59d894c075afcf2d67ab2fdd09199b48fa07b58e7c4864aa4641008b45876b27",
+      "size": 4380
+    },
+    {
+      "path": "inputs/extra.csv",
+      "sha256": "3142c67461970df492f6b2c1e71a873e8f37402cebf9321dc00b65fae78ba9d1",
+      "size": 48201
+    },
+    {
+      "path": "inputs/manifest.json",
+      "sha256": "4103e29002bcb8a43903254e5858ad89d74ac51c8bb7c691c9d53b875c2edaf7",
+      "size": 743
+    },
+    {
+      "path": "inputs/members.parquet",
+      "sha256": "c820c8d7dcf65f85346f76c33707f2187f634ed698954a252d776a9fd5d50f15",
+      "size": 448877
+    },
+    {
+      "path": "inputs/plan.md",
+      "sha256": "c754ff4b01bb564b78e5f96e3dbb9e695fcfa7b4748c780556869f31bed09c6e",
+      "size": 1945
+    }
+  ],
+  "outputs": [
+    {
+      "path": "outputs/baskets.parquet",
+      "sha256": "542eb3484ae36cc6d29ee1c4a06498a2313dd40c9284d7b90cedbce4c1c6501b",
+      "size": 779629
+    },
+    {
+      "path": "outputs/changes.csv.gz",
+      "sha256": "ab234e92c91595908a8ad0e1b5212ad54cb4568396c746cd6e41ade9fb953e07",
+      "size": 128306
+    },
+    {
+      "path": "outputs/checks.csv",
+      "sha256": "63aee57fc681d6ef5522b030f630bdd7e00498598ee8c11f0717fdf342dbd3e0",
+      "size": 1478
+    },
+    {
+      "path": "outputs/cycles.csv",
+      "sha256": "9af7656a084c775c0a46e5b9872c383bd440c4b163fa02dd107ed68e38a8e01e",
+      "size": 57137
+    },
+    {
+      "path": "outputs/daily.parquet",
+      "sha256": "a413b774a7a9355faa4cb18325bac9d1a00c220339d0fc891576f82fe18151cf",
+      "size": 1846446
+    },
+    {
+      "path": "outputs/events.csv",
+      "sha256": "82dddafc65677b5014efb8b36792df9ed9b1355ce57ea0d86792fc27e1bd7b23",
+      "size": 19134
+    },
+    {
+      "path": "outputs/grid.csv",
+      "sha256": "9e5ccfdd091999205356b3af0cd47ebf07db8f38113d5729b2ae077a0e6e9d73",
+      "size": 1270319
+    },
+    {
+      "path": "outputs/interim.csv",
+      "sha256": "658b2972181f58b426c954b3f92fc74cb40b8be776793c92960b48ffe5857296",
+      "size": 3000
+    },
+    {
+      "path": "outputs/intervals.csv",
+      "sha256": "3517a1347f5f17caed3ce239c7c36c98bc665151ea152a1016c27749cb569fbf",
+      "size": 5801
+    },
+    {
+      "path": "outputs/metrics.csv",
+      "sha256": "25025348b714c46f03a878e426e18e468f6c2322dc3517772848a579f5645d7c",
+      "size": 99695
+    },
+    {
+      "path": "outputs/sectors.csv",
+      "sha256": "b75204595487dea31e1335b22ff3bc0e7e72e9e0e2587ea950970c2966549c4f",
+      "size": 155217
+    },
+    {
+      "path": "outputs/tracking.csv",
+      "sha256": "a0aa6900c9685728a9fa5683227df456d7e9c3235b132c6420ba04c93df034ca",
+      "size": 2111
+    },
+    {
+      "path": "outputs/windows.csv",
+      "sha256": "11e60798b125bbc22c01d089aa8f5e24f94275584b9a1655812054cb683cdf3a",
+      "size": 88817
+    },
+    {
+      "path": "outputs/调样对择时的影响.xlsx",
+      "sha256": "348d7898aab40249b22a440e2059a14d9edf51ceb696905aac237ae2fd353376",
+      "size": 702930
+    },
+    {
+      "path": "outputs/调样影响.png",
+      "sha256": "0574d04bd4163e8b5a530d5d173f7158bdb162b70a0aadee840bab60a505299d",
+      "size": 209543
+    }
+  ],
+  "sources": [
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2014Q4.parquet",
+      "sha256": "c11eae06e0b1b874f635de866370c9763db608d702362881613c6d183161b593",
+      "size": 2696602
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2015Q1.parquet",
+      "sha256": "671cf7ff3d7db15e0a8ceaf7dc00464c8a14f94128c20539b4df94ca89a64343",
+      "size": 2673481
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2015Q2.parquet",
+      "sha256": "29bc5d9b9cb57ec0580443e5140cd014a58fc44473a1dde8f469c89244febbc9",
+      "size": 2860679
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2015Q3.parquet",
+      "sha256": "162c7acf1e4b4139a4bef8c580dcd24ae7434fd20fc26e6de8e307b81e2c2a00",
+      "size": 2791389
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2015Q4.parquet",
+      "sha256": "c066ce466238a370e9e382c70bf3f3c6edc6dacd6228399899fb1f980c3fc26c",
+      "size": 2908907
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2016Q1.parquet",
+      "sha256": "8c9304972fca9b22c7f07ee5b07cb12652dc7e52d2b57c78a0e953a49f982a62",
+      "size": 2964180
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2016Q2.parquet",
+      "sha256": "035a16b4569221360d0ef6e26328b18c0b8e8f99d307ca7346c367ce1d06f694",
+      "size": 3005811
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2016Q3.parquet",
+      "sha256": "561512692eb90a4623c329dcba2ffb8b618a292fcb0cb821f5eb6bd874815d1e",
+      "size": 3175864
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2016Q4.parquet",
+      "sha256": "c38f8d72d6556708e4753857cec320674ff9c91479bc62ace398498d48be44ce",
+      "size": 3212984
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2017Q1.parquet",
+      "sha256": "333fbb4964706a759e5b2598875800850fe651ec828435cbb04e1f6bf35445cd",
+      "size": 3329502
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2017Q2.parquet",
+      "sha256": "d46ebbdb1183195f7919859ce5434a6b06084c5df18738dec4b0fc2c3f8854aa",
+      "size": 3460752
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2017Q3.parquet",
+      "sha256": "b024f4b5e138b31c9a21a3c5baae0d226b96863379b9d80cb4a621dc0bdadce6",
+      "size": 3726030
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2017Q4.parquet",
+      "sha256": "ca0a20eaebc00737fb194c323292cadcb13c9048cf8c19f999e06d7a64e9002f",
+      "size": 3693054
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2018Q1.parquet",
+      "sha256": "d3ef4645ada5afb6f43cd5bed4bbb29efc81228a4f465efb0fd5ffdc063ff883",
+      "size": 3688794
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2018Q2.parquet",
+      "sha256": "2b777bd91a8e49f1e8949465524b541c1819a27ec6b503714643e75caf128e08",
+      "size": 3753423
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2018Q3.parquet",
+      "sha256": "10dc875e25313e3dcd61229acb94a4a6e70ea08d74f8d6e721fe4b79cc8c867a",
+      "size": 3939223
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2018Q4.parquet",
+      "sha256": "d9c1afa9971edf06e1df966ea530ce5fd0a0894291161462146a68d7ba1b0a71",
+      "size": 3917195
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2019Q1.parquet",
+      "sha256": "cf7e4efedf3c73f4f725dea081a687d00d183f79d32b77defff7d455857c06c7",
+      "size": 3917197
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2019Q2.parquet",
+      "sha256": "dfc8e54b6df67db254149268c5ec10f3f4269c4221155dd86984397a204a6dd9",
+      "size": 4020780
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2019Q3.parquet",
+      "sha256": "aafa6e9631cb1f122b8035ab5f7d238b2f2472328ae346cb7d4b43a4cd25eb72",
+      "size": 4243929
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2019Q4.parquet",
+      "sha256": "d6fc4babbc75e1dd06947fe0925fb5b93f64106623dcae7a4e55db36d11cc68d",
+      "size": 4136797
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2020Q1.parquet",
+      "sha256": "27533cbe7fee1523f5bb857d752c660fdd3782d2187674a28ac03d9830dfcb9a",
+      "size": 4185499
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2020Q2.parquet",
+      "sha256": "519c06ecfab51262b9423028435abbfd57bbc1536578e179b471d2f1e47d6a41",
+      "size": 4267919
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2020Q3.parquet",
+      "sha256": "a1e018a82c9cb40ce10b5b54805d44ae1bbcf649b35ed68cb16b507399c09391",
+      "size": 4736821
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2020Q4.parquet",
+      "sha256": "1b5ff5327175bc507351b736094887a12bca10f1d855607896fd1d8902e8d060",
+      "size": 4578527
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2021Q1.parquet",
+      "sha256": "424ce9782623fced5bc77e7b87e2cf5b31a3adaf6c1734baa0713e3385097198",
+      "size": 4642217
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2021Q2.parquet",
+      "sha256": "4fcc8381875d942acbb9bef49a3e673b3073e1768b18d38ad727640d5faf6c28",
+      "size": 4847378
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2021Q3.parquet",
+      "sha256": "1dde8b20538de361513cbc218ac679a1650c8cd995d3a17e47ff27f3579b3b60",
+      "size": 5174362
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2021Q4.parquet",
+      "sha256": "06f50022626c27986cc236caa6b61273d5c9dfa8a08fb0b986010a3914ace82a",
+      "size": 5189565
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2022Q1.parquet",
+      "sha256": "ffc060273b67415cde1324af3243cf9b373e5e0b6e466ea2a9ae183e56d277a5",
+      "size": 5199593
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2022Q2.parquet",
+      "sha256": "7c677c422524b07a1015e3167c8c44487c159202a395a9022c76ad9a9d30a776",
+      "size": 5302538
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2022Q3.parquet",
+      "sha256": "571a8ad9d0b669ef89619d60f701c1ee344acad36dbb5d3516e8dfe7676ec473",
+      "size": 5647988
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2022Q4.parquet",
+      "sha256": "5bc123606de1ac8cd9be31eeb1dc809be5443c809e76711c3084b73ac08ab788",
+      "size": 5486191
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2023Q1.parquet",
+      "sha256": "41bcfe27f41ebb5e5d3136c50fe70918845b4690fac0ca4a8c949b2e06830a24",
+      "size": 5498773
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2023Q2.parquet",
+      "sha256": "b63cdc81dd06953a081655169d769b2358efd9d61951843c497a6e0e7c237cc3",
+      "size": 5607725
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2023Q3.parquet",
+      "sha256": "6823b2307695be8bf1b6303485290d2db4b7fd95850464064ffa7f55c6fc75d8",
+      "size": 5896617
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2023Q4.parquet",
+      "sha256": "596d3eea734417c82a474fd80e7d45c499030476775bef03b36ecd1f956322b8",
+      "size": 5772342
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2024Q1.parquet",
+      "sha256": "6143e73a4a7fe5b2cd06f0d722cd876f12a9c4fbe25a632406061d54e6659d33",
+      "size": 5764803
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2024Q2.parquet",
+      "sha256": "a02709d2b9b60d35c7cb6ec48013f7a75936fe971d25c08a2686c237ba354183",
+      "size": 5810051
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2024Q3.parquet",
+      "sha256": "e1d37e52bc8dae47725771bdcbf39e82d6b130da750b9c944a2d544be41bac5e",
+      "size": 5995512
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2024Q4.parquet",
+      "sha256": "29f8c84265b29750520ea3fda7ef7e562c6fd81a506aa3a552ece18eece505c1",
+      "size": 5925009
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2025Q1.parquet",
+      "sha256": "afbe5bdb54beb33eeb484d529d2d25f8706af617b433a599eeeaa0529dd3bd63",
+      "size": 5736068
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2025Q2.parquet",
+      "sha256": "df5adc28c7ffabcde3e528b6f67b3583e2332b966c3f6536d03d1c801a46fb6c",
+      "size": 5887107
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2025Q3.parquet",
+      "sha256": "82a73b99cdb9a60a69ac72bc18dde6b6d3a977935140bcc783ac7751f57f19fa",
+      "size": 6263904
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2025Q4.parquet",
+      "sha256": "740d19de243318f1633c178822137a8dd3aee4ad2320811d9f21fda5fb821bbe",
+      "size": 5952807
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2026Q1.parquet",
+      "sha256": "0d5ded82495ae5719751451df93650ee040a1cd930456c2b689f4d80ff4ec592",
+      "size": 5794320
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2026Q2.parquet",
+      "sha256": "a8e4f2ed2c9419e02caf8b3f2b6e408f05218c705ab6bd0d3c19c1ebede88fc3",
+      "size": 6044135
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2026Q3.parquet",
+      "sha256": "fbbee4f3cb9d322b04d010f21fdad5c01b82792b65dcc05a705e581a3f5771ee",
+      "size": 6386154
+    },
+    {
+      "path": "backtest/output/runs/20261211-stock-cycle/inputs/收益2026Q4.parquet",
+      "sha256": "27bf15b088cf8d9180cb8defd253e314bbf9f25615596157e1c2cb1fa7236099",
+      "size": 5331902
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/closes.csv.gz",
+      "sha256": "ad5053c80317900ff2bfe261ff9a34f0af24ce6ab780367d808cad60032e4312",
+      "size": 1185733
+    },
+    {
+      "path": "backtest/output/runs/20261211-defense-selection/月末行业.parquet",
+      "sha256": "aed0d42445a300aa0071e817ca78d5a990bbff7024027864cca648bf88d89c3b",
+      "size": 3237331
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/contracts.csv.gz",
+      "sha256": "f938fd4d988d25308c6b4de71bcfd7fb6d2f13365d0d88e59d8e4d23d6864069",
+      "size": 139839
+    },
+    {
+      "path": "backtest/output/runs/20261213-industry-five-day-r1/outputs/daily.parquet",
+      "sha256": "1c30bed01cd2434c4fca86a34730854ea2318ffd17fe691d1028664c1fdc68a4",
+      "size": 943821
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/grid.csv",
+      "sha256": "ddc7050a6b1b528b9a97e51b86be79186d17821931a8572f00d77083fb8e0477",
+      "size": 1292570
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CAPCO_DIV_EW.parquet",
+      "sha256": "228b841479796017ebf7563b3a8ea9dc4a81721df530b44ae7bc278ffbbd6e13",
+      "size": 231758
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CAPCO_L1_EW.parquet",
+      "sha256": "bc033880fee76e7fd969cf67fcfc767f59b118b617616616ea37cc2ba471abb2",
+      "size": 236952
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CAPCO_MFG_AUX_EW.parquet",
+      "sha256": "4c16bb6888ee72faa6ff3c14c97b8dcb40d5f3c0081fbe0016d5d1b41dd9fbd6",
+      "size": 207272
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CITIC_L1.parquet",
+      "sha256": "37376d4c3e54cb0bb2c051a328ad203456da4f769206e8a9344f68edb3dc368f",
+      "size": 853644
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CITIC_L2.parquet",
+      "sha256": "3ad1f56cf3944a07d294fb7a5e4bfcff7de665cc5c0872f4953a5bacfe62de2d",
+      "size": 853736
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CITIC_L3.parquet",
+      "sha256": "ae957273f28d1faaefc2c1f0daa84d4f4590115e561eb0658a57b7ef417a1174",
+      "size": 838109
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CNI_L1_EW.parquet",
+      "sha256": "bb9296d35c6ac72244180b542fbd6d793105c7201f5b42efd9a9f06b08efdef3",
+      "size": 707116
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CNI_L2_EW.parquet",
+      "sha256": "935cfb45a7a818bcde309384218649f424723d52f2a028c8de9f66b826d14a68",
+      "size": 860369
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CNI_L3_EW.parquet",
+      "sha256": "27810fc6326fce3f92422cc563b3574cf57ab89983c1393aab839f98c803261b",
+      "size": 790672
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CNI_L4_EW.parquet",
+      "sha256": "f65debf61615cebe3a0329ab21f0b550b0aaedc9874e09229b8417e94026caa5",
+      "size": 699351
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CSI_L1.parquet",
+      "sha256": "349f03e10b32a50b0d7096c5592c595c9b48b29887e34ab618e34b32932b2c55",
+      "size": 259441
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CSI_L2.parquet",
+      "sha256": "599e79248041a41c03400bba02a4c0372ff5636f74be5774bf211d55227371a3",
+      "size": 945005
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CSI_L3.parquet",
+      "sha256": "7accbb6c462e5b20d9d4a0e097df0fcd9e1946a4f64eb1ab4eeff2569686b189",
+      "size": 945501
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CSI_L4.parquet",
+      "sha256": "df46731f69907b9fd52dcd7b32caa4c7fb5b881948d5d9913da83be2af258b19",
+      "size": 431167
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CSRC_DIV_EW.parquet",
+      "sha256": "ecb8ba9f21409601d6b51d454f8d530acc9816d16bbc1c9dbf7492cf08941d7f",
+      "size": 562754
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CSRC_L1_EW.parquet",
+      "sha256": "4d41b4594006ace0cf23ff871caa7c10845d3f5b92ffb3ab75c32d0f8b4daaea",
+      "size": 583169
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-SW_L1.parquet",
+      "sha256": "88b4224bac1f039e00344a38bac85f2740d42263fbd74005ee769a229bd83d5c",
+      "size": 792643
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-SW_L2.parquet",
+      "sha256": "6238ce47cc217668342878a1d9ad6e7682a8d5368393a042265a6a8c4989384a",
+      "size": 802366
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-SW_L3.parquet",
+      "sha256": "8797938f55b82eb04a6aec6602d3a9564abd504a66e229295af41671792a0fe4",
+      "size": 807068
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-WICS_L1_EW.parquet",
+      "sha256": "f4b2eaf2c67d329f014f705576b69073553e125fcfb72e2e5442368e37592bc4",
+      "size": 99968
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-WICS_L2_EW.parquet",
+      "sha256": "bcbec5c0703803a88689e8cd47da3af52a4677c885aac876c200f78a3e673490",
+      "size": 102884
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-WICS_L3_EW.parquet",
+      "sha256": "8ec07ae28d7b889676ce6ca3189c435242853b6aaa052f4d450f57a07f83c970",
+      "size": 102875
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-WICS_L4_EW.parquet",
+      "sha256": "36a11d1037a0c0f8844d8705c48a011db7c580ab85820f2ab103ed35c0b7a622",
+      "size": 102875
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-WIND_8.parquet",
+      "sha256": "ea33d9213e7a88fa95c033c322862b32a78fa797c89c218012160d998268c2de",
+      "size": 316582
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CAPCO_DIV_EW.parquet",
+      "sha256": "d3a0ab69806b843b823af19c5d7ae8f9cfe8eb6785ad10ce6b05966be380c40d",
+      "size": 217269
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CAPCO_L1_EW.parquet",
+      "sha256": "8f54b5e64a7c4fc9cfe779e324bb6a67b36d3623069712fab3f08f5ed3ee4400",
+      "size": 220536
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CAPCO_MFG_AUX_EW.parquet",
+      "sha256": "f550cfaba51e2f23b32c40f6679f85f43dcb805777bbe2ddf056c19616ef83a5",
+      "size": 196722
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CITIC_L1.parquet",
+      "sha256": "0a6c6cd115a7d8c380920c76ef54edd13a97c847a82747dfefee9380b9e8aa5f",
+      "size": 569053
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CITIC_L2.parquet",
+      "sha256": "2058c526655ef1dac34591e19a8f1d16980a554bc7ce5f9e8efcec9f841a1b30",
+      "size": 558933
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CITIC_L3.parquet",
+      "sha256": "c073a6158b598aebcc3756c3d2a9b9b44392ac5f45058707857e2a77f03c6cab",
+      "size": 544122
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CNI_L1_EW.parquet",
+      "sha256": "e8b391bf473b3140ac214547b321b25bf040f5c46862ac29ac4e090dc5cb468a",
+      "size": 468959
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CNI_L2_EW.parquet",
+      "sha256": "349cc8f8abb34c11c465112238add17f51a49dac6957085613665b8aa9df17f5",
+      "size": 568667
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CNI_L3_EW.parquet",
+      "sha256": "c2954ebf4a049658a65f9d5b91ca2939cd0fd0b556c57b2a1d98486a15b78877",
+      "size": 530312
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CNI_L4_EW.parquet",
+      "sha256": "09c894b027883546a4998298c7c67db08341f0e9bed481d29acc5055af953224",
+      "size": 483326
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CSI_L1.parquet",
+      "sha256": "228f416e6a1be0f54bdfb5bfd9b5e3a45c2d31baea348ffa3f885856766b4fd0",
+      "size": 229734
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CSI_L2.parquet",
+      "sha256": "2b7efa4fcb91327974c20380169f990e5154155bd523fd42427d23c49f9e7daf",
+      "size": 605842
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CSI_L3.parquet",
+      "sha256": "bb6df8fb55c54d97cd8fd1bb9716d8989110eea9190a218cfd9c5eca2bf904ac",
+      "size": 612392
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CSI_L4.parquet",
+      "sha256": "185f61e8ffe212eaf6e21fce11b5844d9bb98b5bad1336cab7e3467773ca4062",
+      "size": 285112
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CSRC_DIV_EW.parquet",
+      "sha256": "cf6f4e301b482d289e13cf4415e54f22cf80250c55aeee64022ba73aca1ddbb9",
+      "size": 409158
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-CSRC_L1_EW.parquet",
+      "sha256": "ef2a4f60382bd5525a2d38347249de88a3f55c32f862ade167c9d5b08278d8c5",
+      "size": 431291
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-SW_L1.parquet",
+      "sha256": "86f36e47119dec0f81e14aab48c3d333cdcb0e81b4b01e269fa41f0956218214",
+      "size": 523879
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-SW_L2.parquet",
+      "sha256": "4540d7ee03513210f6fdbee9bdc5f862adada542f72f6832ade5ad42ef77892e",
+      "size": 521683
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-SW_L3.parquet",
+      "sha256": "08898be04c741805681bad1ecf5c5a0f162ffacde04bdd7acca7285fa7f22c05",
+      "size": 521430
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-WICS_L1_EW.parquet",
+      "sha256": "16905cf3d473c3653c76d15f79ffe7a3964ddf9bcd08a045052f7ce33ac794e2",
+      "size": 100180
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-WICS_L2_EW.parquet",
+      "sha256": "30ec996737bbd3e77c7daf93574566863303f3bdd5db89472860e8e0205d7864",
+      "size": 107973
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-WICS_L3_EW.parquet",
+      "sha256": "8134e94fd3e77a89edc4ffecbfc38a0a244aa10ff09d44534f0cdb48603fc15a",
+      "size": 102897
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-WICS_L4_EW.parquet",
+      "sha256": "cc0a6e00872af0493184fcb55625d92a63c958a22f130c28dcdb113de5703e99",
+      "size": 107678
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/spot-WIND_8.parquet",
+      "sha256": "7d57096a6e33634d4f1d977ee5ed6b7d3453bdf72d551ff5b490b2ef48d416f9",
+      "size": 245316
+    },
+    {
+      "path": "backtest/index_rebalance.py",
+      "sha256": "c39828da29f8c3a8b63b9f18bf39f88b323663933aa50e11c3512f4523e6d856",
+      "size": 13349
+    },
+    {
+      "path": "backtest/index_rebalance_inputs.py",
+      "sha256": "47a078d6ebf17ac16aebde0872d3afc09b6eba31c81bd7ed83a34a74d8c72826",
+      "size": 5173
+    },
+    {
+      "path": "backtest/index_rebalance_study.py",
+      "sha256": "dfae68f86ebbcdff6166030a6265cc92eae25844d874e17c99edd4f2c1b663eb",
+      "size": 18553
+    },
+    {
+      "path": "backtest/index_rebalance_report.py",
+      "sha256": "95aff8f7f492124a0861dc700358ae07aa16cdf3994df683565d82b0f1d5794b",
+      "size": 13532
+    },
+    {
+      "path": "backtest/industry_cycle.py",
+      "sha256": "6aa876e421350801f8d92b2fdda3dbe48619fe76f062715037c88a453f9834c9",
+      "size": 12053
+    },
+    {
+      "path": "backtest/intraday_flow_pilot.py",
+      "sha256": "6c9ba7ee354919ecdd3efc7bae1f60e0305e35c015e1a70f20ac354cf6678f26",
+      "size": 9792
+    },
+    {
+      "path": "backtest/metrics.py",
+      "sha256": "a4d0682907a9247dc0bb8bdfa778a6c5b1318ca797d0ddd70ec638c0a6c7975b",
+      "size": 1501
+    },
+    {
+      "path": "backtest/run_manifest.py",
+      "sha256": "77e5a1afa41877fcb54754bdac3cf28fec7dfc5b5b2b0131f7ec6b0f4488707b",
+      "size": 6478
+    }
+  ],
+  "start": "2015-04-16",
+  "status": "complete",
+  "through": "2026-12-08"
+}

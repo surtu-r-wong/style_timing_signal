@@ -1,0 +1,28 @@
+{
+  "outputs": [
+    {
+      "path": "actions.parquet",
+      "sha256": "1cfaf3d6ba4619cf2897c2908fed1285d63db94ece2ac783389aa103f182dc2f",
+      "size": 262193
+    },
+    {
+      "path": "exits.parquet",
+      "sha256": "59d894c075afcf2d67ab2fdd09199b48fa07b58e7c4864aa4641008b45876b27",
+      "size": 4380
+    },
+    {
+      "path": "members.parquet",
+      "sha256": "c820c8d7dcf65f85346f76c33707f2187f634ed698954a252d776a9fd5d50f15",
+      "size": 448877
+    }
+  ],
+  "readonly": true,
+  "tables": [
+    "stock_selector.index_constituent",
+    "stock_selector.stock_daily_price",
+    "stock_selector.stock_dividend_event",
+    "stock_selector.stock_meta"
+  ],
+  "through": "2026-12-08",
+  "timestamp": "2026-12-14T18:11:17.743069+08:00"
+}
