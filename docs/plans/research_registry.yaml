@@ -3,6 +3,8 @@ inventory:
   include_globs:
     - docs/plans/2026-*.md
   exclusions:
+    - {path: docs/plans/2026-11-20-dual-style-production.md, reason: "两池标准和纯风格的生产切换、历史修复及运行记录。"}
+    - {path: docs/plans/2026-11-13-equal-weight-flip-threshold-and-intraday-tool.md, reason: "指定交易日的穿零情景与工具说明，仅解释现役计算。"}
     - {path: docs/plans/2026-07-02-reorganization-design.md, reason: "仓库重组设计，不形成信号研究裁决。"}
     - {path: docs/plans/2026-07-02-reorganization-plan.md, reason: "仓库重组实施计划，不形成信号研究裁决。"}
     - {path: docs/plans/2026-07-03-optimization-roadmap-design.md, reason: "项目级路线图，具体裁决由各研究记录承接。"}
@@ -2020,5 +2022,24 @@ studies:
       spec: [docs/plans/2026-12-08-industry-cycle.md]
       report: [docs/plans/2026-12-09-industry-hierarchy-cycle.md]
       evidence: [backtest/output/runs/20261209-industry-hierarchy-review/fixed_and_early.csv, backtest/output/runs/20261209-industry-hierarchy-review/core_by_comparator.csv]
+    supersedes: []
+    depends_on: []
+
+  - id: a-share-follow-through-2026-12-08
+    title: 跟进日、市场宽度及失效退出
+    family: market-regime
+    status: research_only
+    outcome: descriptive
+    evidence_level: exploratory
+    scope: 三只宽基留出期 33 个成熟跟进日及 16 段重叠合并后的行情。
+    claim: 沪深 300 被宽度筛掉的 3 次期末均亏损，中证 1000 的 2 次均上涨。三指数均未达到预定 ETF 复核条件。
+    non_claims: [不能外推为 ETF 账户收益。]
+    caveats: [各指数被拒绝样本均少于 5 次。]
+    reopen_condition: 增加独立跟进日后按原条件复核。
+    production: {affects: false, role: research_only}
+    documents:
+      spec: [docs/plans/2026-12-08-a-share-follow-through.md]
+      report: [docs/plans/2026-12-08-a-share-follow-through-results.md]
+      evidence: [backtest/output/runs/20261208-follow-through-r1/manifest.json, docs/plans/2026-12-08-a-share-follow-through-results.md]
     supersedes: []
     depends_on: []
