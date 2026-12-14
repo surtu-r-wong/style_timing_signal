@@ -1,0 +1,136 @@
+{
+  "artifacts": [
+    {
+      "path": "inputs/plan.md",
+      "sha256": "a2be4473c3d2993fd35912f1d3c8cb8bb8ce84702eaeba32fc8ada390b7765fe",
+      "size": 2828
+    },
+    {
+      "path": "outputs/daily_sector.csv",
+      "sha256": "eec45a126529aeb074628f2540405d8aa89eac9176a7fdfcc028acecdc86a904",
+      "size": 189084
+    },
+    {
+      "path": "outputs/events.csv",
+      "sha256": "59dd8fa19ad27d1b812643d9e62952a4f6d9b8b087a6f661ea583c0c133c4e60",
+      "size": 4918
+    },
+    {
+      "path": "outputs/groups.csv",
+      "sha256": "f085a2388a6bc6197d7efbcf6c958f57c3cf65203bddc7cf5c3f735c6cb6e6bc",
+      "size": 35557
+    },
+    {
+      "path": "outputs/matches.csv",
+      "sha256": "5b2bb7970658ce30eb8c924159956e23856a706dbcd386633b7bb72abc9716b2",
+      "size": 816
+    },
+    {
+      "path": "outputs/paths.parquet",
+      "sha256": "226f30d30d849fe42692c1250a73036724e7f2d55dfce4ebf106abbf8f968903",
+      "size": 128099
+    },
+    {
+      "path": "outputs/sectors.csv",
+      "sha256": "9eb2d4b856d2e6513266e9ea0758831bb1ba0b1d55aa0af73327c3a908452d79",
+      "size": 28377
+    },
+    {
+      "path": "outputs/windows.csv",
+      "sha256": "ffd450bc290a37760545659034240098d63e963d5c1196cf863e732b51bd0d84",
+      "size": 5260
+    },
+    {
+      "path": "outputs/冲击缓和与行业贡献.xlsx",
+      "sha256": "da98b1fe66e9fc64564957ab20fc700a3c7b0557f425ed2d515ad549466af718",
+      "size": 332938
+    },
+    {
+      "path": "outputs/反弹路径与行业贡献.png",
+      "sha256": "dc8ccb7ee90ea4cd9fc7982b06e62be70214fb42399360657a4aa69f136f6dca",
+      "size": 178002
+    }
+  ],
+  "eligible_days": 477,
+  "flips": 15,
+  "scope": "exploratory",
+  "sources": [
+    {
+      "path": "backtest/output/runs/20261213-bear-reversals-r1/outputs/daily.parquet",
+      "sha256": "b5d10ec2da990002273b84d092d724a359f30ac1e2d3dd613455f92a02698b5f",
+      "size": 684067
+    },
+    {
+      "path": "backtest/output/runs/20261213-bear-reversals-r1/inputs/amount.csv",
+      "sha256": "b4ed6a263304459a8fe3f563ff7a8f4c24942dc9282f1ca5a19fc65eaaf7a236",
+      "size": 113413
+    },
+    {
+      "path": "backtest/output/runs/20261210-breadth-index-quadrants/index_closes.parquet",
+      "sha256": "eae5acf317920f96748c419463745566752681317e873bc952dc6405ea1ad480",
+      "size": 135502
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/contracts.csv.gz",
+      "sha256": "f938fd4d988d25308c6b4de71bcfd7fb6d2f13365d0d88e59d8e4d23d6864069",
+      "size": 139839
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/rosters/CITIC_L1.parquet",
+      "sha256": "168c2bc5ebd7467d92b696c4c31fe926c5f30666fd84835b28597ad7af471ce3",
+      "size": 62473
+    },
+    {
+      "path": "backtest/output/runs/20261210-citic-l1-selection-audit/行业名单与选法核查.xlsx",
+      "sha256": "0ee35b4bec5b9fd416ee99eccb4bb7b8513a39669a0a7fec6df4239336d29923",
+      "size": 387043
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2013.parquet",
+      "sha256": "ccde33c1b7f7920deb8153fd27d98de80f03d0704d10447c64065d7d3dc886d3",
+      "size": 404432
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2020.parquet",
+      "sha256": "68dbcf773455e62ce124f32ab65f79c4e3c5fbfb9a7babd868cd6c16e4b5e2b1",
+      "size": 506601
+    },
+    {
+      "path": "backtest/industry_relief_path.py",
+      "sha256": "f3322966c8f485bd54fa077ba15bc80d8586d99294c225d5445c46992e9452ce",
+      "size": 23328
+    },
+    {
+      "path": "backtest/industry_bear_reversals.py",
+      "sha256": "b43da9ed7d01034c85b9a2a11688960407e67a687f0478ba7293daa0bbe06755",
+      "size": 20363
+    },
+    {
+      "path": "backtest/industry_switch.py",
+      "sha256": "cb1499d3643320d5613baaf78595c613c892f22e1fc0ad323e969c2c9b7be23f",
+      "size": 2869
+    },
+    {
+      "path": "backtest/industry_hierarchy_cycle.py",
+      "sha256": "b829d94f7d63e54d18dc9b42b8369ed8b40da9fef95e4301a9b6eb7847ef7bec",
+      "size": 9602
+    },
+    {
+      "path": "backtest/industry_cycle.py",
+      "sha256": "6aa876e421350801f8d92b2fdda3dbe48619fe76f062715037c88a453f9834c9",
+      "size": 12053
+    },
+    {
+      "path": "backtest/intraday_flow_pilot.py",
+      "sha256": "6c9ba7ee354919ecdd3efc7bae1f60e0305e35c015e1a70f20ac354cf6678f26",
+      "size": 9792
+    },
+    {
+      "path": "signals/equal_weight/generate_signal.py",
+      "sha256": "9cd049a97e044225b7d152ef6fbde01949f82d7cb61875e8f634903f382e364c",
+      "size": 12733
+    }
+  ],
+  "status": "complete",
+  "windows": 27
+}

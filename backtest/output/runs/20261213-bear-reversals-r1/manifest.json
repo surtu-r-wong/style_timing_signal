@@ -1,0 +1,131 @@
+{
+  "artifacts": [
+    {
+      "path": "inputs/amount.csv",
+      "sha256": "b4ed6a263304459a8fe3f563ff7a8f4c24942dc9282f1ca5a19fc65eaaf7a236",
+      "size": 113413
+    },
+    {
+      "path": "inputs/plan.md",
+      "sha256": "aaf59962a926d210fa9d945aebf71e94ee8e8e474e25120f955c1764faaa58b4",
+      "size": 3138
+    },
+    {
+      "path": "outputs/attribution.csv",
+      "sha256": "950893832c4bf5dc54e0d6363772004b61c050be6c2a5209e0dd9e81e9604666",
+      "size": 4905
+    },
+    {
+      "path": "outputs/concentration.csv",
+      "sha256": "f62d860c4f42eb1c22d7375fa8f08adb7da26c8048e11fdf9bf1015bab686d10",
+      "size": 2166
+    },
+    {
+      "path": "outputs/daily.parquet",
+      "sha256": "b5d10ec2da990002273b84d092d724a359f30ac1e2d3dd613455f92a02698b5f",
+      "size": 684067
+    },
+    {
+      "path": "outputs/episodes.csv",
+      "sha256": "5b26767737f97819022d0a00c6267a5a08633a9f1f7d24e4606da4726e2d9358",
+      "size": 297
+    },
+    {
+      "path": "outputs/events.csv",
+      "sha256": "d2c4fd5505d09d39332ca4f072e53e0439ec92fd830ad479506f01f00935e423",
+      "size": 4231
+    },
+    {
+      "path": "outputs/groups.csv",
+      "sha256": "baf076e602ab4579bd12c248fd67d8151a06a4b3f3ac0678187cbffdcc6470c0",
+      "size": 4372
+    },
+    {
+      "path": "outputs/mechanisms.csv",
+      "sha256": "0e5910ebbf8ac3dc4ac34020f1119d69ce0746a828da38491866ad0990b1048f",
+      "size": 6521
+    },
+    {
+      "path": "outputs/streaks.csv",
+      "sha256": "34c553641c3319e6995acd7539741f857f6e65d836db697d1e4eb6cc6331337d",
+      "size": 1161
+    },
+    {
+      "path": "outputs/熊市翻多与机制.xlsx",
+      "sha256": "bc997f0487fcf1ba6e139b48499ac6fb8fa00e42870bf8cf21e26737373f23f4",
+      "size": 27848
+    }
+  ],
+  "cutoff": "2026-12-08",
+  "flips": 15,
+  "observations": 2832,
+  "scope": "exploratory",
+  "sources": [
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2013.parquet",
+      "sha256": "ccde33c1b7f7920deb8153fd27d98de80f03d0704d10447c64065d7d3dc886d3",
+      "size": 404432
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2020.parquet",
+      "sha256": "68dbcf773455e62ce124f32ab65f79c4e3c5fbfb9a7babd868cd6c16e4b5e2b1",
+      "size": 506601
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CITIC_L1.parquet",
+      "sha256": "37376d4c3e54cb0bb2c051a328ad203456da4f769206e8a9344f68edb3dc368f",
+      "size": 853644
+    },
+    {
+      "path": "backtest/output/runs/20261211-bull-bear-futures/主指数逐日.parquet",
+      "sha256": "b3f652793299aa9bb05de4f899099ecc498a0211c0acf20c3b61bb78125c55c3",
+      "size": 395731
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/contracts.csv.gz",
+      "sha256": "f938fd4d988d25308c6b4de71bcfd7fb6d2f13365d0d88e59d8e4d23d6864069",
+      "size": 139839
+    },
+    {
+      "path": "backtest/output/runs/20261210-breadth-index-quadrants/index_closes.parquet",
+      "sha256": "eae5acf317920f96748c419463745566752681317e873bc952dc6405ea1ad480",
+      "size": 135502
+    },
+    {
+      "path": "backtest/output/runs/20261210-breadth-index-quadrants/stock_breadth.parquet",
+      "sha256": "6372b41b688c251f0fda63fe4d519dff21033a28b9bd0bed324c0d412b0b5b28",
+      "size": 311402
+    },
+    {
+      "path": "backtest/industry_bear_reversals.py",
+      "sha256": "b43da9ed7d01034c85b9a2a11688960407e67a687f0478ba7293daa0bbe06755",
+      "size": 20363
+    },
+    {
+      "path": "backtest/industry_switch.py",
+      "sha256": "cb1499d3643320d5613baaf78595c613c892f22e1fc0ad323e969c2c9b7be23f",
+      "size": 2869
+    },
+    {
+      "path": "backtest/industry_hierarchy_cycle.py",
+      "sha256": "b829d94f7d63e54d18dc9b42b8369ed8b40da9fef95e4301a9b6eb7847ef7bec",
+      "size": 9602
+    },
+    {
+      "path": "backtest/industry_cycle.py",
+      "sha256": "6aa876e421350801f8d92b2fdda3dbe48619fe76f062715037c88a453f9834c9",
+      "size": 12053
+    },
+    {
+      "path": "backtest/intraday_flow_pilot.py",
+      "sha256": "6c9ba7ee354919ecdd3efc7bae1f60e0305e35c015e1a70f20ac354cf6678f26",
+      "size": 9792
+    },
+    {
+      "path": "signals/equal_weight/generate_signal.py",
+      "sha256": "9cd049a97e044225b7d152ef6fbde01949f82d7cb61875e8f634903f382e364c",
+      "size": 12733
+    }
+  ],
+  "status": "complete"
+}

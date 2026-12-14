@@ -1,0 +1,11 @@
+[Unit]
+Description=Record the closing industry switch and retry before the next fill
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 21:15:00 Asia/Shanghai
+OnCalendar=Mon..Fri *-*-* 10:15:00 Asia/Shanghai
+AccuracySec=1s
+Persistent=true
+
+[Install]
+WantedBy=timers.target

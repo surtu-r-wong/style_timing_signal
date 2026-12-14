@@ -1,0 +1,12 @@
+[Unit]
+Description=Capture local industry-switch research signals and mark paired simulated accounts
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/claude-code/style_timing_signal
+ExecStart=%h/miniconda3/bin/python3 -B -m backtest.industry_switch_forward capture
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 NUMEXPR_NUM_THREADS=1 ARROW_NUM_THREADS=1
+LimitAS=2000000000
+TimeoutStartSec=3min
+UMask=0077
+NoNewPrivileges=yes

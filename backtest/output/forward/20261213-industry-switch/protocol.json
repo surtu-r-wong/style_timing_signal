@@ -1,0 +1,77 @@
+{
+  "bear_drawdown": 0.2,
+  "bull_rebound": 0.2,
+  "cost_bps": 3,
+  "cutoff": "2026-12-08",
+  "factor": [
+    20,
+    40,
+    5
+  ],
+  "files": [
+    {
+      "path": "docs/plans/2026-12-13-industry-bear-reversals.md",
+      "sha256": "aaf59962a926d210fa9d945aebf71e94ee8e8e474e25120f955c1764faaa58b4",
+      "size": 3138
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2020.parquet",
+      "sha256": "68dbcf773455e62ce124f32ab65f79c4e3c5fbfb9a7babd868cd6c16e4b5e2b1",
+      "size": 506601
+    },
+    {
+      "path": "backtest/output/runs/20261210-breadth-index-quadrants/index_closes.parquet",
+      "sha256": "eae5acf317920f96748c419463745566752681317e873bc952dc6405ea1ad480",
+      "size": 135502
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/closes.csv.gz",
+      "sha256": "ad5053c80317900ff2bfe261ff9a34f0af24ce6ab780367d808cad60032e4312",
+      "size": 1185733
+    },
+    {
+      "path": "backtest/industry_switch_forward.py",
+      "sha256": "d7347e655db2e392d3fe646f441fa3315eb093924747723cd8e9b23eb316d12d",
+      "size": 10604
+    },
+    {
+      "path": "backtest/industry_switch.py",
+      "sha256": "cb1499d3643320d5613baaf78595c613c892f22e1fc0ad323e969c2c9b7be23f",
+      "size": 2869
+    },
+    {
+      "path": "backtest/industry_hierarchy_cycle.py",
+      "sha256": "b829d94f7d63e54d18dc9b42b8369ed8b40da9fef95e4301a9b6eb7847ef7bec",
+      "size": 9602
+    },
+    {
+      "path": "signals/equal_weight/generate_signal.py",
+      "sha256": "9cd049a97e044225b7d152ef6fbde01949f82d7cb61875e8f634903f382e364c",
+      "size": 12733
+    },
+    {
+      "path": "backtest/industry_cycle.py",
+      "sha256": "6aa876e421350801f8d92b2fdda3dbe48619fe76f062715037c88a453f9834c9",
+      "size": 12053
+    },
+    {
+      "path": "backtest/intraday_flow_pilot.py",
+      "sha256": "6c9ba7ee354919ecdd3efc7bae1f60e0305e35c015e1a70f20ac354cf6678f26",
+      "size": 9792
+    },
+    {
+      "path": "backtest/data.py",
+      "sha256": "d1530442541ca8d3594135e2d91879079f07acb2370cedfb39393fd1653a88f5",
+      "size": 5137
+    },
+    {
+      "path": "backtest/metrics.py",
+      "sha256": "a4d0682907a9247dc0bb8bdfa778a6c5b1318ca797d0ddd70ec638c0a6c7975b",
+      "size": 1501
+    }
+  ],
+  "fill": "T+1 close",
+  "industry": "CITIC_L1-2020",
+  "lookback": 252,
+  "size": 8
+}

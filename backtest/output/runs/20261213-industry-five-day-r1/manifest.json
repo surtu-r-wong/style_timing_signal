@@ -1,0 +1,268 @@
+{
+  "artifacts": [
+    {
+      "path": "inputs/early.parquet",
+      "sha256": "989fa410d84d747af0c95649b31c0e42032d13bcca8deae57446fe3954ccea50",
+      "size": 344147
+    },
+    {
+      "path": "inputs/plan.md",
+      "sha256": "5b606ccc851e89ea4917b61ed89f5e7dd8b0ede3654ab8d947025437041eca04",
+      "size": 3710
+    },
+    {
+      "path": "outputs/breadth.csv",
+      "sha256": "87944347615d34dfad820569d87b7fc3043678bdc8b6166d692294cf8a12eb23",
+      "size": 4382
+    },
+    {
+      "path": "outputs/coverage.csv",
+      "sha256": "80dca0a4cbac60485a0ce3b74407ec50546d9062eef20ca4b21eef5c1abaa6df",
+      "size": 251
+    },
+    {
+      "path": "outputs/daily.parquet",
+      "sha256": "1c30bed01cd2434c4fca86a34730854ea2318ffd17fe691d1028664c1fdc68a4",
+      "size": 943821
+    },
+    {
+      "path": "outputs/early_coverage.csv",
+      "sha256": "d06aaf5a9300bf2e6050700b8cb8da79867fb0630c488b1864bfeb84fe0feda3",
+      "size": 167
+    },
+    {
+      "path": "outputs/early_daily.parquet",
+      "sha256": "cf50aa5d6f8429a5ce288786b855c2d12a3bc88d0cfbdae318099eee57ba04d1",
+      "size": 77178
+    },
+    {
+      "path": "outputs/early_events.csv",
+      "sha256": "08c44e7ccf17ffb8d0a4810d27facd53f103c09396825103a5e71421919253c8",
+      "size": 282
+    },
+    {
+      "path": "outputs/events.csv",
+      "sha256": "c08dedfbecf6929664c0d067b956e691daefe0ef8498b45655cc2a7aa44c5049",
+      "size": 7946
+    },
+    {
+      "path": "outputs/groups.csv",
+      "sha256": "ffe3d721ff7236f6db810e26b55d1cf8e62dd6cf47cc1e59864a7236fddcce93",
+      "size": 3331
+    },
+    {
+      "path": "outputs/metrics.csv",
+      "sha256": "b053a1fe81fa9d1f1e9c5b52b940301beac3a173ae93645770356f6bdc95819e",
+      "size": 15418
+    },
+    {
+      "path": "outputs/reconciliation.csv",
+      "sha256": "d2e18e19ef917d9307085e0ce43251a182145c3b3bbfdcbb9a6863011627f4e3",
+      "size": 6648
+    },
+    {
+      "path": "outputs/summary.csv",
+      "sha256": "ac27ee2d2773cfdc51e0904d2c3366fb82daad5029867d5129e2f026157b4860",
+      "size": 4965
+    },
+    {
+      "path": "outputs/trades.csv",
+      "sha256": "1b0473612e0510925285e08b1b84cc06e997d58a333e782bc2bec28de54afaa5",
+      "size": 5945
+    },
+    {
+      "path": "outputs/五日干预与跨行业复核.xlsx",
+      "sha256": "0ba8a6a7ca31f073e02cf42c5741afd8c833dcb38924b26615e05af519018203",
+      "size": 48435
+    },
+    {
+      "path": "outputs/五日账户与月份敏感性.png",
+      "sha256": "e7f933030587d2756bb9cfbef2956b8c3f44777121bb430ff5def1f3d3f40280",
+      "size": 123495
+    }
+  ],
+  "bootstrap_seed": 1213,
+  "cutoff": "2026-12-08",
+  "early_proxy_only": true,
+  "fee_bps": 3,
+  "scope": "exploratory",
+  "sessions": 2832,
+  "sources": [
+    {
+      "path": "backtest/output/runs/20261213-bear-reversals-r1/inputs/amount.csv",
+      "sha256": "b4ed6a263304459a8fe3f563ff7a8f4c24942dc9282f1ca5a19fc65eaaf7a236",
+      "size": 113413
+    },
+    {
+      "path": "backtest/output/runs/20261213-bear-reversals-r1/outputs/daily.parquet",
+      "sha256": "b5d10ec2da990002273b84d092d724a359f30ac1e2d3dd613455f92a02698b5f",
+      "size": 684067
+    },
+    {
+      "path": "backtest/output/runs/20261210-breadth-index-quadrants/index_closes.parquet",
+      "sha256": "eae5acf317920f96748c419463745566752681317e873bc952dc6405ea1ad480",
+      "size": 135502
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/contracts.csv.gz",
+      "sha256": "f938fd4d988d25308c6b4de71bcfd7fb6d2f13365d0d88e59d8e4d23d6864069",
+      "size": 139839
+    },
+    {
+      "path": "backtest/output/runs/20261208-industry-cycle-r2/inputs/closes.csv.gz",
+      "sha256": "ad5053c80317900ff2bfe261ff9a34f0af24ce6ab780367d808cad60032e4312",
+      "size": 1185733
+    },
+    {
+      "path": "backtest/output/runs/20261213-industry-relief-r1/outputs/events.csv",
+      "sha256": "59dd8fa19ad27d1b812643d9e62952a4f6d9b8b087a6f661ea583c0c133c4e60",
+      "size": 4918
+    },
+    {
+      "path": "backtest/output/runs/20261213-industry-relief-r1/outputs/windows.csv",
+      "sha256": "ffd450bc290a37760545659034240098d63e963d5c1196cf863e732b51bd0d84",
+      "size": 5260
+    },
+    {
+      "path": "backtest/output/runs/20261213-industry-relief-r1/outputs/paths.parquet",
+      "sha256": "226f30d30d849fe42692c1250a73036724e7f2d55dfce4ebf106abbf8f968903",
+      "size": 128099
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2013.parquet",
+      "sha256": "ccde33c1b7f7920deb8153fd27d98de80f03d0704d10447c64065d7d3dc886d3",
+      "size": 404432
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/CITIC_L1-2020.parquet",
+      "sha256": "68dbcf773455e62ce124f32ab65f79c4e3c5fbfb9a7babd868cd6c16e4b5e2b1",
+      "size": 506601
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-CITIC_L1.parquet",
+      "sha256": "37376d4c3e54cb0bb2c051a328ad203456da4f769206e8a9344f68edb3dc368f",
+      "size": 853644
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L1-2011.parquet",
+      "sha256": "e976417d02a8de46d1f8d39ce6d175d05697db7c5d751db049c78da6caf5a472",
+      "size": 53922
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L1-2014.parquet",
+      "sha256": "909ef02917de7dd8a1365e9617db32ae75ccc5b9ae5fe35716dc578f4ec71d51",
+      "size": 477466
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L1-2021.parquet",
+      "sha256": "75cd7c5cd29c8ffe525eb2aaf0ffe1cf3e1022ca372aaee987f667ecd43bc631",
+      "size": 381476
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-SW_L1.parquet",
+      "sha256": "88b4224bac1f039e00344a38bac85f2740d42263fbd74005ee769a229bd83d5c",
+      "size": 792643
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L2-2011.parquet",
+      "sha256": "5719dbba912e1032855f86652b7f5fc6187f75220b7358b5f92c3bec8ae2114d",
+      "size": 173706
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L2-2014.parquet",
+      "sha256": "3f349e7f6c353d93235903e902685ebccb9becc62162bb391227713062f038b3",
+      "size": 1695874
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L2-2021.parquet",
+      "sha256": "8bf90090d6fd82e2bfc0373b5dc2fa9931b47708cb5ea2fdddd7f23f3f1af719",
+      "size": 1489620
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-SW_L2.parquet",
+      "sha256": "6238ce47cc217668342878a1d9ad6e7682a8d5368393a042265a6a8c4989384a",
+      "size": 802366
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L3-2011.parquet",
+      "sha256": "bd839dedf70d55231e2720463162d37d5a76d21757f02b4c99e08ca2a279cc4c",
+      "size": 404487
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L3-2014.parquet",
+      "sha256": "48149c8a29efd455494c37808022b321ca843bafdde3d3c6a5d368d8df5781e7",
+      "size": 3792212
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-returns/SW_L3-2021.parquet",
+      "sha256": "0331cdab5ce6310a6220c3611199e26484511a255e6fca692bf0049e7cc6468e",
+      "size": 3098391
+    },
+    {
+      "path": "backtest/output/runs/20261209-industry-hierarchy-backtest/daily/futures-SW_L3.parquet",
+      "sha256": "8797938f55b82eb04a6aec6602d3a9564abd504a66e229295af41671792a0fe4",
+      "size": 807068
+    },
+    {
+      "path": "backtest/industry_five_day.py",
+      "sha256": "5770c9f539cd48acf36875d9eda949774a8a6eff6ddb06fc55471c5071b3ee32",
+      "size": 23543
+    },
+    {
+      "path": "backtest/industry_five_day_report.py",
+      "sha256": "a15d4aa4b6a49c4c7fcf5e27daa27882039c6079860f550ff6726a11a8deb3ce",
+      "size": 8796
+    },
+    {
+      "path": "backtest/industry_bear_reversals.py",
+      "sha256": "b43da9ed7d01034c85b9a2a11688960407e67a687f0478ba7293daa0bbe06755",
+      "size": 20363
+    },
+    {
+      "path": "backtest/industry_switch.py",
+      "sha256": "cb1499d3643320d5613baaf78595c613c892f22e1fc0ad323e969c2c9b7be23f",
+      "size": 2869
+    },
+    {
+      "path": "backtest/industry_hierarchy_cycle.py",
+      "sha256": "b829d94f7d63e54d18dc9b42b8369ed8b40da9fef95e4301a9b6eb7847ef7bec",
+      "size": 9602
+    },
+    {
+      "path": "backtest/industry_cycle.py",
+      "sha256": "6aa876e421350801f8d92b2fdda3dbe48619fe76f062715037c88a453f9834c9",
+      "size": 12053
+    },
+    {
+      "path": "backtest/industry_relief_path.py",
+      "sha256": "f3322966c8f485bd54fa077ba15bc80d8586d99294c225d5445c46992e9452ce",
+      "size": 23328
+    },
+    {
+      "path": "backtest/intraday_flow_pilot.py",
+      "sha256": "6c9ba7ee354919ecdd3efc7bae1f60e0305e35c015e1a70f20ac354cf6678f26",
+      "size": 9792
+    },
+    {
+      "path": "backtest/paired_bootstrap.py",
+      "sha256": "9de3d5ab5a6756c4cbf71bae42b7b51377bfe86e7034f5d98ca29b942b5c8d07",
+      "size": 8647
+    },
+    {
+      "path": "backtest/metrics.py",
+      "sha256": "a4d0682907a9247dc0bb8bdfa778a6c5b1318ca797d0ddd70ec638c0a6c7975b",
+      "size": 1501
+    },
+    {
+      "path": "backtest/data.py",
+      "sha256": "d1530442541ca8d3594135e2d91879079f07acb2370cedfb39393fd1653a88f5",
+      "size": 5137
+    },
+    {
+      "path": "signals/equal_weight/generate_signal.py",
+      "sha256": "9cd049a97e044225b7d152ef6fbde01949f82d7cb61875e8f634903f382e364c",
+      "size": 12733
+    }
+  ],
+  "status": "complete"
+}
