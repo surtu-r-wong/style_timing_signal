@@ -399,6 +399,37 @@ def test_real_message_fits_wechat_limit(tmp_path):
     assert len(text.encode("utf-8")) <= nw.WECHAT_TEXT_LIMIT
 
 
+def test_four_industry_candidates_keep_existing_lines_and_input_alert(tmp_path):
+    from signals.futures_challengers import REFERENCE, write_json
+    from signals.basis_reference import REFERENCE_PATH
+    status = make_tree(tmp_path)
+    status["steps"] = [{"step": step, "status": "OK"}
+                       for step in ("basis_reference", "futures_challengers")]
+    header, values = ["date", "ew_score", "ew_direction"], [DATES[-1], .2784, 1]
+    for code in ("T1", "T2", "T3"):
+        header += [code + col for col in ("_score", "_direction", "_sample_date")]
+        values += [.2, -1, DATES[0]]
+    _write_csv(tmp_path / REFERENCE_PATH, header, [values])
+    active = dict(age=5, start=DATES[0], target=1)
+    item = dict(score=-.18, flip=False, five=active, calm=active, switch=-1)
+    row = dict(date=DATES[-1], fill="2026-09-23", ew_score=.2784, incumbent=1,
+               efficiency=dict(value=.2, threshold=.1, cut=True, target=1),
+               earnings=dict(value=-1., threshold=0., cut=False, target=1, delayed=False,
+                             snapshot=DATES[-1], expected=DATES[-1]),
+               industry=dict(sessions=DATES, bull=0, relief=False, citic=item, sw=item))
+    write_json(tmp_path / REFERENCE / (DATES[-1] + ".json"), row)
+    text, _, lines = compose(tmp_path, status)
+    assert "中信整段切换｜行业 -0.1800｜目标 满空｜分歧" in lines
+    assert text.count("第 5/5 日") == 3 and "T3 斜率变化" in text
+    assert "共同盈利修订" in text and "IF 路径效率" in text and "护栏 OK" in text
+    assert len(text.encode()) <= nw.WECHAT_TEXT_LIMIT
+    status.update(topup="OFFICE_LATE", topup_reason="待补" * 500)
+    status["upstream"]["gaps"] = DATES
+    text, _, _ = compose(tmp_path, status)
+    assert "⚠ 输入未到齐" in text and "⚠ 上游缺 5 天" in text
+    assert "申万翻多五日" in text and len(text.encode()) <= nw.WECHAT_TEXT_LIMIT
+
+
 @pytest.fixture
 def stub():
     """本地 webhook 桩：记录收到的 JSON；reply 可改成非 0 errcode。"""

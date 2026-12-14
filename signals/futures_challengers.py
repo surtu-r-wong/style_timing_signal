@@ -215,6 +215,15 @@ def generate(ew_file, folder, config):
                     cur.execute("ROLLBACK TO SAVEPOINT challenger")
                     result[name] = dict(error=str(exc) if isinstance(exc, Missing) else type(exc).__name__)
                 cur.execute("RELEASE SAVEPOINT challenger")
+            # Keep the two existing targets even if an industry input or calculation fails.
+            cur.execute("SAVEPOINT industry")
+            try:
+                from signals.industry_challengers import read_industry
+                result["industry"] = read_industry(cur, ew_file, day, score)
+            except Exception as exc:
+                cur.execute("ROLLBACK TO SAVEPOINT industry")
+                result["industry"] = {"error": type(exc).__name__}
+            cur.execute("RELEASE SAVEPOINT industry")
     write_json(folder / f"{day.date()}.json", result)
     return result
 
@@ -230,6 +239,11 @@ def main():
                           load_db_config(args.config) if args.config else load_db_config())
         print(f"股指挑战者 {record['date']}："
               + "，".join(record[k].get("error", "已计算") for k in ("efficiency", "earnings")))
+        industry = record["industry"]
+        for key, label in (("citic", "中信一级"), ("sw", "申万一级")):
+            item = industry.get(key, industry)
+            reason = item.get("error") or item.get("gap") or item.get("calm", {}).get("error")
+            print(label + (" 缺报或部分缺报 " + reason if reason else " 已计算"))
         return 0
     except Exception as exc:
         print("股指挑战者输入暂缺：" + (str(exc) if isinstance(exc, Missing) else type(exc).__name__))

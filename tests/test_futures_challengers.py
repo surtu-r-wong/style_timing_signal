@@ -31,6 +31,7 @@ def test_sent_and_due_for_both_candidates(tmp_path):
     marker = f"\n已推送企业微信（信号日 {day}，628 字节）"
     body = message()
     assert "中位 0.2000｜目标 半空" in body and "｜目标 满空" in body
+    assert "中信" not in body and "申万" not in body
     assert check_message(body + marker, day, fill) == "齐报 2/2"
     assert "回执" in check_message(body, day, fill)
     assert "日期" in check_message(body + marker, day, date(2026, 12, 8))

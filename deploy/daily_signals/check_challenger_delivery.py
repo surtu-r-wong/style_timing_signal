@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from backtest.data import _connect
+from deploy.daily_signals import industry_report
 from signals.common.config import load_db_config
 
 START = date(2026, 12, 1)
@@ -43,8 +44,10 @@ def check_message(log, day, fill):
             lines.append(line)
     if received is None:
         return "⚠ 无当日晚报成功回执"
-    if not any(re.fullmatch(rf"【股指挑战者】{fill} 收盘模拟目标｜现役 {POSITION}", s) for s in received):
-        return "⚠ IF、盈利缺报或目标日期不符"
+    headers = [s for s in received if s.startswith("【股指挑战者】")]
+    if len(headers) != 1 or not re.fullmatch(rf"【股指挑战者】{fill} 收盘模拟目标｜现役 (?:满多|满空|空仓)", headers[0]):
+        return ("⚠ 挑战者缺报或目标日期不符" if day >= industry_report.START
+                else "⚠ IF、盈利缺报或目标日期不符")
     issues = []
     for label, short in (("IF 路径效率", "IF"), ("共同盈利修订", "盈利")):
         found = [s for s in received if s.startswith(label + "｜")]
@@ -60,7 +63,11 @@ def check_message(log, day, fill):
             match = re.fullmatch(rf"共同盈利修订｜[+-]\d+\.\d+（快照 (\d{{4}}-\d\d-\d\d)）｜目标 {POSITION}", found[0])
             if not match or date.fromisoformat(match[1]) > day:
                 issues.append("盈利读数无效")
-    return "⚠ " + "、".join(issues) if issues else "齐报 2/2"
+    if day >= industry_report.START:
+        issues.extend(industry_report.delivery_issues(received, headers[0].split()[-1]))
+    if issues:
+        return "⚠ " + "、".join(issues)
+    return "齐报 6/6" if day >= industry_report.START else "齐报 2/2"
 
 
 def main():

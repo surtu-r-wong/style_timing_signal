@@ -271,11 +271,16 @@ def basis_reference_lines(root: Path, status: dict, as_of: str, ew: Line) -> lis
 
 
 def challenger_lines(root, status, as_of, ew):
+    from deploy.daily_signals import industry_report
+
     step = next((s for s in (status.get("steps") or []) if isinstance(s, dict) and s.get("step") == "futures_challengers"), None)
     if step is None:
         return []
     labels = {"efficiency": "IF 路径效率", "earnings": "共同盈利修订"}
     missing = [name + "｜缺报" for name in labels.values()]
+    industry_due = date.fromisoformat(as_of) >= industry_report.START
+    if industry_due:
+        missing.extend(industry_report.missing_lines())
     try:
         if step.get("status") != "OK" or ew.last_date != as_of:
             return missing
@@ -284,6 +289,7 @@ def challenger_lines(root, status, as_of, ew):
         score = float(ew.value)
         direction = int(score > 0) - int(score < 0)
         if (row["date"] != as_of or row["ew_score"] != score or row["incumbent"] != direction
+                or not math.isfinite(score) or getattr(ew, "position", direction) != direction
                 or date.fromisoformat(row["fill"]) <= date.fromisoformat(as_of)):
             return missing
     except (KeyError, OSError, TypeError, ValueError):
@@ -317,6 +323,8 @@ def challenger_lines(root, status, as_of, ew):
             lines.append(f"{label}｜{detail}｜目标 {positions[expected]}")
         except (KeyError, TypeError, ValueError):
             lines.append(label + "｜缺报（记录校验失败）")
+    if industry_due or "industry" in row:
+        lines.extend(industry_report.industry_lines(row.get("industry"), as_of, direction))
     return lines
 
 
@@ -337,6 +345,9 @@ def compose_message(root: Path, status: dict, *, today: str) -> tuple[str, str]:
     lines.append("【其余生产线·参考】")
     lines += [f"  {describe(line, as_of)}" for line in others]
     health = health_lines(status)
+    # An unusually long input explanation must not displace the alert or the gap count.
+    if len("\n".join(lines + health).encode()) > WECHAT_TEXT_LIMIT and status.get("topup_reason"):
+        health = health_lines({**status, "topup_reason": "明细见当日运行日志"})
     reference = basis_reference_lines(root, status, as_of, ew) if ew else []
     if reference:
         # Preserve the holdings and all health warnings when the channel is near its byte limit.
