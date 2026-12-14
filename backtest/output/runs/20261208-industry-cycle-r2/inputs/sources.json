@@ -1,0 +1,466 @@
+{
+  "end": "2026-12-08",
+  "methodology": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/indices/detail/files/zh_CN/H30199_Index_Methodology_cn.pdf",
+  "csi_requests": {
+    "932077": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932077&startDate=20230313&endDate=20261208",
+        "sha256": "df6218ad5cef36e2139b305248454a5028bbd79f16475fb2c10afb7bead5af0d"
+      }
+    ],
+    "932078": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932078&startDate=20230313&endDate=20261208",
+        "sha256": "053f8b86e3cea0c91e63316b24a582c6a96493f2dbb8cb317c835efaa418c032"
+      }
+    ],
+    "932079": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932079&startDate=20230313&endDate=20261208",
+        "sha256": "39693a0339f6945d599a50f001fd6b900dcdce2e24e35163077c9172f3280dc3"
+      }
+    ],
+    "932080": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932080&startDate=20230313&endDate=20261208",
+        "sha256": "a1cf33b692b4471b2230b8e8653d328d5d68040286150ce1d2e09a99d6530354"
+      }
+    ],
+    "932081": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932081&startDate=20230313&endDate=20261208",
+        "sha256": "ad19a538c50431a8c2f4345a5abef33b85ab268d0b96a0dbd95c173db1b02a18"
+      }
+    ],
+    "932082": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932082&startDate=20230313&endDate=20261208",
+        "sha256": "36331b1ca81ca2b176414523300c9d01638f30d4c6d2f017e957bbe45e9a8b0b"
+      }
+    ],
+    "932083": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932083&startDate=20230313&endDate=20261208",
+        "sha256": "6907d13dc2e28b5e5c5b5bbe2657cba63abf058eea19a22f9022ad38c1c265d3"
+      }
+    ],
+    "932084": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932084&startDate=20230313&endDate=20261208",
+        "sha256": "29f482e01edf8ce99dca1ca5a4b713d66bf1b205da28eddfb43adf23e4bcefac"
+      }
+    ],
+    "932085": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932085&startDate=20230313&endDate=20261208",
+        "sha256": "23d4603c1df6d6315ff7452f8869ded0a3f68334b60c2c17e78831172ddcee93"
+      }
+    ],
+    "932086": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932086&startDate=20230313&endDate=20261208",
+        "sha256": "4d4eef8944089ecee3fff83bcbc9ec41290b6a26e1f30a77ed910f93cdcf05ba"
+      }
+    ],
+    "931775": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931775&startDate=20130715&endDate=20261208",
+        "sha256": "e7c7e4d77984c0bafd3c4a2be95359fac3d323bf8e80b0c4934304ec4c053357"
+      }
+    ],
+    "399986": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=399986&startDate=20130715&endDate=20261208",
+        "sha256": "e8784236047e04ec16be807c6f17eb992380d75ee95c70c44b5338dc7b9ffdf9"
+      }
+    ],
+    "930910": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=930910&startDate=20161212&endDate=20261208",
+        "sha256": "8c5c3b8e288f1b654edc903f4a16f7d5f8d177c506bdd86190b528c971165bd7"
+      }
+    ],
+    "H30164": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30164&startDate=20130715&endDate=20261208",
+        "sha256": "a8fc13c53290c2c3469a31c8a596144250bce7bd12b7500f5f5e7d4c1edfbeca"
+      }
+    ],
+    "H30166": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30166&startDate=20130715&endDate=20261208",
+        "sha256": "002106dcae2e304eef771e8527c32370ef679baebc7063eebea7b2dbe467186a"
+      }
+    ],
+    "H30170": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30170&startDate=20130715&endDate=20261208",
+        "sha256": "7e275fe78948467319ad97f92c86f4a9d010d64093ba1208d836c31149c7c050"
+      }
+    ],
+    "H30171": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30171&startDate=20130715&endDate=20261208",
+        "sha256": "22929c2bb6c272675c908320a9dd5699bdc26f79446139c0cd400aab13c83e9d"
+      }
+    ],
+    "H30173": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30173&startDate=20130715&endDate=20261208",
+        "sha256": "a179848cbd3403ea1cabbb8d0ee7aed4b81c101cb7485c2f93f5f7f8ecb57c09"
+      }
+    ],
+    "H30174": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30174&startDate=20130715&endDate=20261208",
+        "sha256": "e67f0186f938e937845bc2a692eb43eca3d92be4065f7da33d4105795fd8bcb0"
+      }
+    ],
+    "H30175": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30175&startDate=20130715&endDate=20261208",
+        "sha256": "c5f4fa254ce05443c92773f7142ef5ef5b527fa3e17810a9393d286f2bc48263"
+      }
+    ],
+    "H30177": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30177&startDate=20130715&endDate=20261208",
+        "sha256": "63ae6df8347a8ef5d027d431f6542f1e3ec7130b443e4c15c9b70d361ac4b9fd"
+      }
+    ],
+    "H30179": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30179&startDate=20130715&endDate=20261208",
+        "sha256": "e98d8ce3e8e8adb609e8d8b5561655276597dab9a2bfacb92c2a2aa689a6c2b2"
+      }
+    ],
+    "H30182": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30182&startDate=20130715&endDate=20261208",
+        "sha256": "e0e9a5e6333c0bca1779149edd3411e9933790f56737e37e0695a30aebb7264e"
+      }
+    ],
+    "H30183": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30183&startDate=20130715&endDate=20261208",
+        "sha256": "fba2231580eed9c72026e44e55b9dd9dcdb2f568ae73002d95c72141d123fc63"
+      }
+    ],
+    "H30184": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30184&startDate=20130715&endDate=20261208",
+        "sha256": "dfc4b81bfce68ef607d626935b47f7709b3bc5de5e89240b1a8dd0fecc41f56f"
+      }
+    ],
+    "H30186": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30186&startDate=20130715&endDate=20261208",
+        "sha256": "c2d831eae942dcb82dfbaee7441d45ec52608579ee8993d69c1a58289275f719"
+      }
+    ],
+    "H30187": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30187&startDate=20130715&endDate=20261208",
+        "sha256": "4e63748955e58b6638a8c18ae53b799bbdbbc1cc666684a871786dce126b6e8d"
+      }
+    ],
+    "H30196": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30196&startDate=20130715&endDate=20261208",
+        "sha256": "731a1b1892c54240762b48363240c65f365703f2f1ff94dd5c42b433ee27c02d"
+      }
+    ],
+    "H30211": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30211&startDate=20130715&endDate=20261208",
+        "sha256": "01889a3c74edb20b122054c6652f4985c951f4498460b1f12fdd6c0a9821ccc2"
+      }
+    ],
+    "931931": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931931&startDate=20220721&endDate=20261208",
+        "sha256": "88d70f3b64280f2039d9ca1368fca4c03ece3ddb9d98a3c1984305b74de83103"
+      }
+    ],
+    "931932": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931932&startDate=20220721&endDate=20261208",
+        "sha256": "dc25c1c7f0ac5a82ef7cb26f655f44fa770ca322ed12c2a7a687aa117645fece"
+      }
+    ],
+    "931933": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931933&startDate=20220721&endDate=20261208",
+        "sha256": "d601a59099092738addf5a03964231bb90981a73a8630821d5ed036511b8f70a"
+      }
+    ],
+    "931934": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931934&startDate=20220721&endDate=20261208",
+        "sha256": "7d11beb781950bc9b7222f48c3f686e534682aaeb70ea5d41529fa1c8355153b"
+      }
+    ],
+    "931935": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931935&startDate=20220721&endDate=20261208",
+        "sha256": "303d9372ff1f61b21613c5619ea9981df3a76873a0f661ed9d5904064e7c185b"
+      }
+    ],
+    "931936": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931936&startDate=20220721&endDate=20261208",
+        "sha256": "f7e49ad4e0e02a7840641e9a06180b2bba0197c4786fba570b5ffb28e2fad3b4"
+      }
+    ],
+    "931937": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931937&startDate=20220721&endDate=20261208",
+        "sha256": "8678029c944761036a8ed51b78542b5be81708844d352c79dc333750963871a2"
+      }
+    ],
+    "931938": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931938&startDate=20220721&endDate=20261208",
+        "sha256": "3ffedf260b9da29c3a6c44e02e6e3333833bb00b1615e2119e71b34e2058b6e4"
+      }
+    ],
+    "931939": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931939&startDate=20220721&endDate=20261208",
+        "sha256": "b919f7ebad2b9bcbe29f6d263d237d6a67918a03a9003b8d01cdfe7818566f9a"
+      }
+    ],
+    "931940": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931940&startDate=20220721&endDate=20261208",
+        "sha256": "7a93f1c9d3962d7252ed2426ce6333a874cbda0a95b3d7bcddf52ba99d7d3c3a"
+      }
+    ],
+    "931941": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=931941&startDate=20220721&endDate=20261208",
+        "sha256": "c87a720ea2bd70266364d0a65b7d82095b93da37ca9df439e8692cf3554a2e63"
+      }
+    ],
+    "932143": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932143&startDate=20231018&endDate=20261208",
+        "sha256": "3b3a70fddf801b4ffc6497d039fc6ebb6103357e5de857e64cb8dc52e237e870"
+      }
+    ],
+    "932144": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932144&startDate=20231018&endDate=20261208",
+        "sha256": "caf1a9525801366e21ad40bdde11754076389954355e7138b1e8f606ac12eaae"
+      }
+    ],
+    "932145": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932145&startDate=20231018&endDate=20261208",
+        "sha256": "89904c84da4f69be7681549649d19397417140a5de40e69b7d06f7c5d75867a4"
+      }
+    ],
+    "930697": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=930697&startDate=20150707&endDate=20261208",
+        "sha256": "67b1e3ea9449b837bb0ee5cd960ed5bd4420610aff98fc0b9567f13bd9f9e4cf"
+      }
+    ],
+    "930911": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=930911&startDate=20161212&endDate=20261208",
+        "sha256": "e2cd059287c7b3ad6ddf6463235d78cb12761d22e8d3757cffd5fa890dc26ac0"
+      }
+    ],
+    "H30192": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30192&startDate=20130715&endDate=20261208",
+        "sha256": "d3b7403bc89e989b934c2c5a11fda5118084016718d1822b0c5e4eeac0b2a7f8"
+      }
+    ],
+    "H30193": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30193&startDate=20130715&endDate=20261208",
+        "sha256": "c5c966c9f455a5ce4b101ca97451fae34d984ac14b6f38d063e76ad66649f0fc"
+      }
+    ],
+    "H30195": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30195&startDate=20130715&endDate=20261208",
+        "sha256": "9d476e9c49948c88a1ff5f4c9546dea3ad736bfec14976ba907706b76d6c04a2"
+      }
+    ],
+    "H30197": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30197&startDate=20130715&endDate=20261208",
+        "sha256": "9d26019be91e47a29b39d877ad77af94e3b2e4275f8b3b54168ec4835b8a22a6"
+      }
+    ],
+    "H30199": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30199&startDate=20130715&endDate=20261208",
+        "sha256": "708fff6ba8d082b00b7dab50e5499c3845e20d36a7d964241e7f7c4aec57ade8"
+      }
+    ],
+    "H30200": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30200&startDate=20130715&endDate=20261208",
+        "sha256": "f336849f3759c52784a690bae85d5c7c9d6d1e24644aaca35489a547423f497b"
+      }
+    ],
+    "H30203": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30203&startDate=20130715&endDate=20261208",
+        "sha256": "ea18665f59228b32e3a5d39b059beaa908fa80f26a43cba56f16f9a84c084743"
+      }
+    ],
+    "H30204": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30204&startDate=20130715&endDate=20261208",
+        "sha256": "14d85032296304be8d70b6db95d79ff9d46de3a698a1fe93c3c79001242c6369"
+      }
+    ],
+    "H30206": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30206&startDate=20130715&endDate=20261208",
+        "sha256": "d152976c24d25c1db97ea46db6a96d6af8a37260774057b869181bc90f6141b6"
+      }
+    ],
+    "H30208": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30208&startDate=20130715&endDate=20261208",
+        "sha256": "1e9dfa71623f6335bcc2d24e3843cf6480051c15c3f82f460556918784d5e986"
+      }
+    ],
+    "H30209": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30209&startDate=20130715&endDate=20261208",
+        "sha256": "d109d9309760a658891672a2bf3943a114ed3969d982767c2b316166b7cee8b4"
+      }
+    ],
+    "H30214": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30214&startDate=20130715&endDate=20261208",
+        "sha256": "6c9fc403261492b1d32aa4f9880b7408ae95bb106a0bc632506852e777c87bb8"
+      }
+    ],
+    "H30215": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30215&startDate=20130715&endDate=20261208",
+        "sha256": "26aa16139b0374f00680962195a2c79bb04899c880cfe0e06efaf7d52b56839d"
+      }
+    ],
+    "H30217": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30217&startDate=20130715&endDate=20261208",
+        "sha256": "8b36bf528b298fc24ff426d3565e87d5b37965bb6317e913e837450d9531689b"
+      }
+    ],
+    "H30218": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30218&startDate=20130715&endDate=20261208",
+        "sha256": "686784824dae5aa422c3ec3cc1ce1efb10539d1d87eeb80c9046de62b025579c"
+      }
+    ],
+    "H30219": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30219&startDate=20130715&endDate=20261208",
+        "sha256": "3cf3346e2c9ba24b97632474d8ae461deec52a467d136931136fc4d03a9be1c0"
+      }
+    ],
+    "H30220": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30220&startDate=20130715&endDate=20261208",
+        "sha256": "d9af27ad3281bedaf600f0456fb698d0d38271b08b391de16b1ee9ced45e8dd8"
+      }
+    ],
+    "H30221": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30221&startDate=20130715&endDate=20261208",
+        "sha256": "a646e78f6e21aa589ff805952a69aa412e5e4e18015f849d26fb784d43c27c0e"
+      }
+    ],
+    "H30222": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=H30222&startDate=20130715&endDate=20261208",
+        "sha256": "e7f8714c1461af6b74981c05ac64ff5b38fecf74f383995c17c21741cbe93937"
+      }
+    ],
+    "932087": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932087&startDate=20230329&endDate=20261208",
+        "sha256": "5e0a2dc4c3fe66dee51f635870f160b133e89598cc90c80646d9f7c1f24067e4"
+      }
+    ],
+    "932088": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932088&startDate=20230323&endDate=20261208",
+        "sha256": "b9947fdbcd66c7534ae29ab34fe6465fb42f6d3cbbf9473b2ec18b818840c187"
+      }
+    ],
+    "932089": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932089&startDate=20230323&endDate=20261208",
+        "sha256": "9473f37ed6c14b584dba48395dcfa2a5ff6aca8d904db7a8a908dbdc28f3fc19"
+      }
+    ],
+    "932090": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932090&startDate=20230323&endDate=20261208",
+        "sha256": "3e510f9639f1c36cec966540b82765ecf831cc096d6e6c62a4afcc6703228a89"
+      }
+    ],
+    "932091": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932091&startDate=20230323&endDate=20261208",
+        "sha256": "6026259cc0fb4e14e5c1cead8198fe77a6834c1a7c8a777eca99656db265b925"
+      }
+    ],
+    "932092": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932092&startDate=20230329&endDate=20261208",
+        "sha256": "d58b5f81dcd793e76789b53c016185dfe3764e1a72c02e6017fce555025f897a"
+      }
+    ],
+    "932093": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932093&startDate=20230329&endDate=20261208",
+        "sha256": "1629f3e10a0d019217dfd89e011dbb0e0bf9f4de5cd4e302935cc1a284d98aac"
+      }
+    ],
+    "932094": [
+      {
+        "url": "https://www.csindex.com.cn/csindex-home/perf/index-perf?indexCode=932094&startDate=20230329&endDate=20261208",
+        "sha256": "27573951ee992dc241d04d8fd07b4d64ae48da8b532523a87e646859bf535a1e"
+      }
+    ]
+  },
+  "unavailable": [],
+  "local_tables": [
+    "stock_selector.index_daily",
+    "public.futures_daily"
+  ],
+  "supplement": {
+    "parent": {
+      "path": "backtest/output/runs/20261208-industry-cycle-r1/manifest.json",
+      "size": 3580,
+      "sha256": "0ede3641459d841d1ff9fc1de2b220a353ad13ad69cedbf2efa16223fa3fac3c"
+    },
+    "added": [
+      "H30222",
+      "932087",
+      "932088",
+      "932089",
+      "932090",
+      "932091",
+      "932092",
+      "932093",
+      "932094"
+    ],
+    "code": {
+      "path": "backtest/industry_cycle_supplement.py",
+      "size": 6283,
+      "sha256": "e3ff5f849f135450b31d5de640ec283acfe031fb7c317057db9b6406a0bc8c53"
+    }
+  }
+}

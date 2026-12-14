@@ -1,0 +1,14 @@
+{
+  "read_only": true,
+  "snapshot": "2026-12-11T11:04:56.705974+08:00",
+  "start": "2014-01-01",
+  "end": "2026-12-08",
+  "codes": [
+    "000985.CSI",
+    "000300.SH",
+    "000905.SH",
+    "000852.SH"
+  ],
+  "stock_source": "stock_selector.stock_daily_price",
+  "index_source": "stock_selector.index_daily"
+}

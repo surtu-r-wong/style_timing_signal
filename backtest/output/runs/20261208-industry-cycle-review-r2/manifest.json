@@ -1,0 +1,42 @@
+{
+  "code": [
+    {
+      "path": "backtest/industry_cycle_review.py",
+      "sha256": "da54071d177cb11c80c93eb7aacebd3ac9f74a8c004a36187b5b8144acdf0ad3",
+      "size": 5010
+    },
+    {
+      "path": "backtest/paired_bootstrap.py",
+      "sha256": "9de3d5ab5a6756c4cbf71bae42b7b51377bfe86e7034f5d98ca29b942b5c8d07",
+      "size": 8647
+    }
+  ],
+  "outputs": [
+    {
+      "path": "common_window_grid.png",
+      "sha256": "0da40e8a5d2bec291dd051c79ab2e01c3d333001551fba85ef7e064abab8d32d",
+      "size": 106948
+    },
+    {
+      "path": "conditional_market.csv",
+      "sha256": "ba2aa4731fcce288657c6b7ba53495fae41714b8c91a8b56def9544bd0442923",
+      "size": 4626
+    },
+    {
+      "path": "paired_intervals.csv",
+      "sha256": "1f993ea6967c9cab4438574e12a71022ed135a31cc2e9771b92fdcae1b27660d",
+      "size": 792
+    },
+    {
+      "path": "parameter_summary.csv",
+      "sha256": "762f61a75e4a6ae8caac7f16d8ab4a8f20bb658a5efbdbccdf9f817e52ca44c0",
+      "size": 10367
+    }
+  ],
+  "parent": {
+    "path": "backtest/output/runs/20261208-industry-cycle-r2/manifest.json",
+    "sha256": "cd3a359412c21a1d3f5bb4e14b65b1a6a82adc96c08b7041da57602d9097cd06",
+    "size": 3905
+  },
+  "status": "complete"
+}

@@ -1,0 +1,259 @@
+{
+  "baseline": "/home/elfbob/claude-code/style_timing_signal/backtest/output/runs/20261208-industry-cycle-r2/inputs",
+  "code": {
+    "path": "backtest/industry_hierarchy_inputs.py",
+    "sha256": "bf3853914141b6fd83dc330867a3b847b63032548f6b7c71297585520f69e831",
+    "size": 10933
+  },
+  "files": [
+    {
+      "path": "CAPCO_DIV_EW-dated.parquet",
+      "sha256": "2a5d94c0e6fa1d2dec6be2e49e06898f6f9b5f730bcbab657e807b9eb9dfb5dd",
+      "size": 350572
+    },
+    {
+      "path": "CAPCO_L1_EW-dated.parquet",
+      "sha256": "27cbe217143d7e8aeab1ee0b98eb53fcd51683409bbeaf321ac608bc6344d130",
+      "size": 84785
+    },
+    {
+      "path": "CAPCO_MFG_AUX_EW-dated.parquet",
+      "sha256": "bc6a15c276eaded501615a7e413715c121d187107e3beb83a0ec88f82140dc05",
+      "size": 48239
+    },
+    {
+      "path": "CITIC_L1-2013.parquet",
+      "sha256": "ccde33c1b7f7920deb8153fd27d98de80f03d0704d10447c64065d7d3dc886d3",
+      "size": 404432
+    },
+    {
+      "path": "CITIC_L1-2020.parquet",
+      "sha256": "68dbcf773455e62ce124f32ab65f79c4e3c5fbfb9a7babd868cd6c16e4b5e2b1",
+      "size": 506601
+    },
+    {
+      "path": "CITIC_L2-2013.parquet",
+      "sha256": "0c48c316eea1e8fe9c5196f7400599961c1d1f8af5884d721208989a673aaf5f",
+      "size": 569712
+    },
+    {
+      "path": "CITIC_L2-2020.parquet",
+      "sha256": "067a25fc1659c6a55b67cca42d8b22749ea1e6580b6d4aa40e884b8db92cc95e",
+      "size": 1781957
+    },
+    {
+      "path": "CITIC_L3-2013.parquet",
+      "sha256": "6e834fc903551e786a5c05af3bc710341487516be1e4d4395b975d943cbd2a7d",
+      "size": 1122951
+    },
+    {
+      "path": "CITIC_L3-2020.parquet",
+      "sha256": "5449f4449a50db2450079ca72f213c4df81e899eae3534ba9a84bd0d967b7c96",
+      "size": 4522822
+    },
+    {
+      "path": "CNI_L1_EW-2012.parquet",
+      "sha256": "2e30884426c8ac159b4335abe2996868ebbd63b3a7c8d48c81c487f577afaaec",
+      "size": 97343
+    },
+    {
+      "path": "CNI_L1_EW-2019.parquet",
+      "sha256": "caabcb3c81432c4ffd57d179de5f8308b27db84a2ab5d2886b9521eca90f93aa",
+      "size": 130279
+    },
+    {
+      "path": "CNI_L2_EW-2012.parquet",
+      "sha256": "2d44243fdf4de74813ae80ae9cab3497263aaa31000df168de0935cb9840111a",
+      "size": 247462
+    },
+    {
+      "path": "CNI_L2_EW-2019.parquet",
+      "sha256": "5eee29d47e70f16235bf93fc0714bc31d89aa2033a466c7a6f4a3ee6a65fc32f",
+      "size": 325794
+    },
+    {
+      "path": "CNI_L3_EW-2012.parquet",
+      "sha256": "6bf545e8cce82e31567c62c925984d7e6ac044fe9e95777a54a849400b4d734f",
+      "size": 656450
+    },
+    {
+      "path": "CNI_L3_EW-2019.parquet",
+      "sha256": "4c9f1197a1bf012de46a76c8640c53727a78f336db6b6884a5e323ef1892ca43",
+      "size": 900664
+    },
+    {
+      "path": "CNI_L4_EW-2012.parquet",
+      "sha256": "5039a5775379e5acc4f8ba7d7c957057917612a9c0e89b03f55899a6c34d2471",
+      "size": 1247875
+    },
+    {
+      "path": "CNI_L4_EW-2019.parquet",
+      "sha256": "9b29ff515fff9725c571fb9f93effebfa7cff0fff721200aa475f3c4d804a9f6",
+      "size": 1641743
+    },
+    {
+      "path": "CSI_L1-published_series.parquet",
+      "sha256": "d30f9f3f14114d80541c1c3019f72cdd8fee0afa0d6f0eadf014eb715382d854",
+      "size": 152289
+    },
+    {
+      "path": "CSI_L2-published_series.parquet",
+      "sha256": "a5cd2037b677694714a86eab1c32414e53662ca2fd61c69225a296cbc2d3f8c1",
+      "size": 729469
+    },
+    {
+      "path": "CSI_L3-published_series.parquet",
+      "sha256": "3f0f57676cbc72197af0612c3b80795d791c621343a2a702de0d28a42259381f",
+      "size": 751771
+    },
+    {
+      "path": "CSI_L4-published_series.parquet",
+      "sha256": "88281ea63b0c6fa5582f27975b0a26776b5ffb148f481cd1e51d597e54ed6183",
+      "size": 188807
+    },
+    {
+      "path": "CSRC_DIV_EW-2012.parquet",
+      "sha256": "d1c36102b7e0404dca1f92d397ce17af78f7cac91c3aa676c597267ade1a85d6",
+      "size": 977895
+    },
+    {
+      "path": "CSRC_L1_EW-2012.parquet",
+      "sha256": "9cc4ffd52494329174ede77edf88036dfbc8a33acaabc795d4b5ac3ea7cc679e",
+      "size": 246359
+    },
+    {
+      "path": "SW_L1-2011.parquet",
+      "sha256": "e976417d02a8de46d1f8d39ce6d175d05697db7c5d751db049c78da6caf5a472",
+      "size": 53922
+    },
+    {
+      "path": "SW_L1-2014.parquet",
+      "sha256": "909ef02917de7dd8a1365e9617db32ae75ccc5b9ae5fe35716dc578f4ec71d51",
+      "size": 477466
+    },
+    {
+      "path": "SW_L1-2021.parquet",
+      "sha256": "75cd7c5cd29c8ffe525eb2aaf0ffe1cf3e1022ca372aaee987f667ecd43bc631",
+      "size": 381476
+    },
+    {
+      "path": "SW_L2-2011.parquet",
+      "sha256": "5719dbba912e1032855f86652b7f5fc6187f75220b7358b5f92c3bec8ae2114d",
+      "size": 173706
+    },
+    {
+      "path": "SW_L2-2014.parquet",
+      "sha256": "3f349e7f6c353d93235903e902685ebccb9becc62162bb391227713062f038b3",
+      "size": 1695874
+    },
+    {
+      "path": "SW_L2-2021.parquet",
+      "sha256": "8bf90090d6fd82e2bfc0373b5dc2fa9931b47708cb5ea2fdddd7f23f3f1af719",
+      "size": 1489620
+    },
+    {
+      "path": "SW_L3-2011.parquet",
+      "sha256": "bd839dedf70d55231e2720463162d37d5a76d21757f02b4c99e08ca2a279cc4c",
+      "size": 404487
+    },
+    {
+      "path": "SW_L3-2014.parquet",
+      "sha256": "48149c8a29efd455494c37808022b321ca843bafdde3d3c6a5d368d8df5781e7",
+      "size": 3792212
+    },
+    {
+      "path": "SW_L3-2021.parquet",
+      "sha256": "0331cdab5ce6310a6220c3611199e26484511a255e6fca692bf0049e7cc6468e",
+      "size": 3098391
+    },
+    {
+      "path": "WICS_L1_EW-2024_anchor.parquet",
+      "sha256": "1bf60e1e3e1c7a9461d9a521bcc7143e915c65d6386bf729ca97ccbeb24d3c55",
+      "size": 22443
+    },
+    {
+      "path": "WICS_L2_EW-2024_anchor.parquet",
+      "sha256": "ed25d9193420e152e905cab6b1ae7ea4cd5e4b24d20c8195f666636e41b7d91e",
+      "size": 65082
+    },
+    {
+      "path": "WICS_L3_EW-2024_anchor.parquet",
+      "sha256": "8c744acf86ece40a6157c8e0c093270dce6f618b2af347ed56d1b84e33475824",
+      "size": 129855
+    },
+    {
+      "path": "WICS_L4_EW-2024_anchor.parquet",
+      "sha256": "155fa3579bf2731574b01050a6aa87db2e660b8c3cbc2aab7d1ad9d78c22ff85",
+      "size": 254924
+    },
+    {
+      "path": "WIND_8-published_series.parquet",
+      "sha256": "f1af6f12fe85750565873e49bdfcf24d715d9bc283ed1b77f738912a3f89b8f4",
+      "size": 147292
+    },
+    {
+      "path": "member_coverage.csv",
+      "sha256": "263073e1bb4b5665ddaf82ce7db65c8276919545a8679a3d559666fb83d5a1b4",
+      "size": 12232
+    },
+    {
+      "path": "segments.csv",
+      "sha256": "2b5c77fd541f3aa669d7a789cccc26a08b6c1258410dc8319ee8a70f0a5395f2",
+      "size": 3235
+    }
+  ],
+  "office": "/home/elfbob/claude-code/data_manager/findings/2026-12-09-style-timing-industry-hierarchies/delivery",
+  "office_inputs": [
+    {
+      "path": "industry_closes.csv.gz",
+      "sha256": "2eb688dbddc919273cbdf0c7762bf5fd644bfde3353f0c0767452d3a098684ac",
+      "size": 18276157
+    },
+    {
+      "path": "sw_edition_price_coverage.csv",
+      "sha256": "536b095995725f90e0da16dad7c9daca00d499db59ef55fe7505d2bc020ebc87",
+      "size": 140973
+    },
+    {
+      "path": "citic_2013_price_coverage.csv",
+      "sha256": "0767dc74913baf1dcfc46ae52f585732e41cc9ac1d5a04af8e97e5e0ca1a6c57",
+      "size": 21799
+    },
+    {
+      "path": "citic_revision_index_coverage.csv",
+      "sha256": "60b9a6ececde7a20f19283c3ff17a73020a817a89a7790bae52f019d854a4ba6",
+      "size": 52448
+    },
+    {
+      "path": "price_visibility.csv",
+      "sha256": "432ccd64ee3e68dc8bb2e7187cb39866729d6828c817a9c98d6546b17d734a05",
+      "size": 76719
+    },
+    {
+      "path": "cni_announced_members.csv.gz",
+      "sha256": "611874686371b247ce02ae39c9a0d5fe4768c7868b5b03fbacff5083aac93bfb",
+      "size": 248851
+    },
+    {
+      "path": "official_dated_members_normalized.csv.gz",
+      "sha256": "95464cff770d9dec5f710c023bc41a5fae2f3c14d7d5a992783d6dfe50a49b47",
+      "size": 1996536
+    },
+    {
+      "path": "wind_dated_members.csv.gz",
+      "sha256": "e7ccb2f4fb5dc07496065ee4610fd6af82be3b14debf052dfbc23d3825eb6d06",
+      "size": 1520113
+    },
+    {
+      "path": "cni_2012_issuer_catalog.csv",
+      "sha256": "f151d60fd286094835f4a8d6e18acdb4651dca9956b1ea0dee6b3d639b31897c",
+      "size": 56750
+    },
+    {
+      "path": "cni_2019_issuer_catalog.csv",
+      "sha256": "70d556eda384a29075fa9979fb596e120418e1460cfe1a61bbd14685517181a3",
+      "size": 73430
+    }
+  ],
+  "snapshot_table": "stock_selector.stock_daily_price: close / pre_close - 1"
+}

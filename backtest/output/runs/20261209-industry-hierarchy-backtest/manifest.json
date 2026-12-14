@@ -1,0 +1,451 @@
+{
+  "baseline": [
+    {
+      "path": "closes.csv.gz",
+      "sha256": "ad5053c80317900ff2bfe261ff9a34f0af24ce6ab780367d808cad60032e4312",
+      "size": 1185733
+    },
+    {
+      "path": "incumbents.csv",
+      "sha256": "a7f5c6f88586eabbb49a1a3885c34f2df1a95b73e9ff1e434997bef70a26e587",
+      "size": 63931
+    },
+    {
+      "path": "contracts.csv.gz",
+      "sha256": "f938fd4d988d25308c6b4de71bcfd7fb6d2f13365d0d88e59d8e4d23d6864069",
+      "size": 139839
+    }
+  ],
+  "code": [
+    {
+      "path": "backtest/industry_hierarchy_cycle.py",
+      "sha256": "b829d94f7d63e54d18dc9b42b8369ed8b40da9fef95e4301a9b6eb7847ef7bec",
+      "size": 9602
+    },
+    {
+      "path": "backtest/industry_hierarchy_inputs.py",
+      "sha256": "bf3853914141b6fd83dc330867a3b847b63032548f6b7c71297585520f69e831",
+      "size": 10933
+    },
+    {
+      "path": "backtest/industry_cycle.py",
+      "sha256": "6aa876e421350801f8d92b2fdda3dbe48619fe76f062715037c88a453f9834c9",
+      "size": 12053
+    },
+    {
+      "path": "backtest/metrics.py",
+      "sha256": "a4d0682907a9247dc0bb8bdfa778a6c5b1318ca797d0ddd70ec638c0a6c7975b",
+      "size": 1501
+    },
+    {
+      "path": "backtest/momentum_scan.py",
+      "sha256": "6182e0afbe9cb555ef5f64b8a29545152c0e6b5342d38e0ee92867f5315065c7",
+      "size": 12225
+    },
+    {
+      "path": "signals/equal_weight/generate_signal.py",
+      "sha256": "9cd049a97e044225b7d152ef6fbde01949f82d7cb61875e8f634903f382e364c",
+      "size": 12733
+    },
+    {
+      "path": "backtest/intraday_flow_pilot.py",
+      "sha256": "6c9ba7ee354919ecdd3efc7bae1f60e0305e35c015e1a70f20ac354cf6678f26",
+      "size": 9792
+    },
+    {
+      "path": "backtest/paired_bootstrap.py",
+      "sha256": "9de3d5ab5a6756c4cbf71bae42b7b51377bfe86e7034f5d98ca29b942b5c8d07",
+      "size": 8647
+    }
+  ],
+  "end": "2026-12-08",
+  "files": [
+    {
+      "path": "daily/futures-CAPCO_DIV_EW.parquet",
+      "sha256": "228b841479796017ebf7563b3a8ea9dc4a81721df530b44ae7bc278ffbbd6e13",
+      "size": 231758
+    },
+    {
+      "path": "daily/futures-CAPCO_L1_EW.parquet",
+      "sha256": "bc033880fee76e7fd969cf67fcfc767f59b118b617616616ea37cc2ba471abb2",
+      "size": 236952
+    },
+    {
+      "path": "daily/futures-CAPCO_MFG_AUX_EW.parquet",
+      "sha256": "4c16bb6888ee72faa6ff3c14c97b8dcb40d5f3c0081fbe0016d5d1b41dd9fbd6",
+      "size": 207272
+    },
+    {
+      "path": "daily/futures-CITIC_L1.parquet",
+      "sha256": "37376d4c3e54cb0bb2c051a328ad203456da4f769206e8a9344f68edb3dc368f",
+      "size": 853644
+    },
+    {
+      "path": "daily/futures-CITIC_L2.parquet",
+      "sha256": "3ad1f56cf3944a07d294fb7a5e4bfcff7de665cc5c0872f4953a5bacfe62de2d",
+      "size": 853736
+    },
+    {
+      "path": "daily/futures-CITIC_L3.parquet",
+      "sha256": "ae957273f28d1faaefc2c1f0daa84d4f4590115e561eb0658a57b7ef417a1174",
+      "size": 838109
+    },
+    {
+      "path": "daily/futures-CNI_L1_EW.parquet",
+      "sha256": "bb9296d35c6ac72244180b542fbd6d793105c7201f5b42efd9a9f06b08efdef3",
+      "size": 707116
+    },
+    {
+      "path": "daily/futures-CNI_L2_EW.parquet",
+      "sha256": "935cfb45a7a818bcde309384218649f424723d52f2a028c8de9f66b826d14a68",
+      "size": 860369
+    },
+    {
+      "path": "daily/futures-CNI_L3_EW.parquet",
+      "sha256": "27810fc6326fce3f92422cc563b3574cf57ab89983c1393aab839f98c803261b",
+      "size": 790672
+    },
+    {
+      "path": "daily/futures-CNI_L4_EW.parquet",
+      "sha256": "f65debf61615cebe3a0329ab21f0b550b0aaedc9874e09229b8417e94026caa5",
+      "size": 699351
+    },
+    {
+      "path": "daily/futures-CSI_L1.parquet",
+      "sha256": "349f03e10b32a50b0d7096c5592c595c9b48b29887e34ab618e34b32932b2c55",
+      "size": 259441
+    },
+    {
+      "path": "daily/futures-CSI_L2.parquet",
+      "sha256": "599e79248041a41c03400bba02a4c0372ff5636f74be5774bf211d55227371a3",
+      "size": 945005
+    },
+    {
+      "path": "daily/futures-CSI_L3.parquet",
+      "sha256": "7accbb6c462e5b20d9d4a0e097df0fcd9e1946a4f64eb1ab4eeff2569686b189",
+      "size": 945501
+    },
+    {
+      "path": "daily/futures-CSI_L4.parquet",
+      "sha256": "df46731f69907b9fd52dcd7b32caa4c7fb5b881948d5d9913da83be2af258b19",
+      "size": 431167
+    },
+    {
+      "path": "daily/futures-CSRC_DIV_EW.parquet",
+      "sha256": "ecb8ba9f21409601d6b51d454f8d530acc9816d16bbc1c9dbf7492cf08941d7f",
+      "size": 562754
+    },
+    {
+      "path": "daily/futures-CSRC_L1_EW.parquet",
+      "sha256": "4d41b4594006ace0cf23ff871caa7c10845d3f5b92ffb3ab75c32d0f8b4daaea",
+      "size": 583169
+    },
+    {
+      "path": "daily/futures-SW_L1.parquet",
+      "sha256": "88b4224bac1f039e00344a38bac85f2740d42263fbd74005ee769a229bd83d5c",
+      "size": 792643
+    },
+    {
+      "path": "daily/futures-SW_L2.parquet",
+      "sha256": "6238ce47cc217668342878a1d9ad6e7682a8d5368393a042265a6a8c4989384a",
+      "size": 802366
+    },
+    {
+      "path": "daily/futures-SW_L3.parquet",
+      "sha256": "8797938f55b82eb04a6aec6602d3a9564abd504a66e229295af41671792a0fe4",
+      "size": 807068
+    },
+    {
+      "path": "daily/futures-WICS_L1_EW.parquet",
+      "sha256": "f4b2eaf2c67d329f014f705576b69073553e125fcfb72e2e5442368e37592bc4",
+      "size": 99968
+    },
+    {
+      "path": "daily/futures-WICS_L2_EW.parquet",
+      "sha256": "bcbec5c0703803a88689e8cd47da3af52a4677c885aac876c200f78a3e673490",
+      "size": 102884
+    },
+    {
+      "path": "daily/futures-WICS_L3_EW.parquet",
+      "sha256": "8ec07ae28d7b889676ce6ca3189c435242853b6aaa052f4d450f57a07f83c970",
+      "size": 102875
+    },
+    {
+      "path": "daily/futures-WICS_L4_EW.parquet",
+      "sha256": "36a11d1037a0c0f8844d8705c48a011db7c580ab85820f2ab103ed35c0b7a622",
+      "size": 102875
+    },
+    {
+      "path": "daily/futures-WIND_8.parquet",
+      "sha256": "ea33d9213e7a88fa95c033c322862b32a78fa797c89c218012160d998268c2de",
+      "size": 316582
+    },
+    {
+      "path": "daily/spot-CAPCO_DIV_EW.parquet",
+      "sha256": "d3a0ab69806b843b823af19c5d7ae8f9cfe8eb6785ad10ce6b05966be380c40d",
+      "size": 217269
+    },
+    {
+      "path": "daily/spot-CAPCO_L1_EW.parquet",
+      "sha256": "8f54b5e64a7c4fc9cfe779e324bb6a67b36d3623069712fab3f08f5ed3ee4400",
+      "size": 220536
+    },
+    {
+      "path": "daily/spot-CAPCO_MFG_AUX_EW.parquet",
+      "sha256": "f550cfaba51e2f23b32c40f6679f85f43dcb805777bbe2ddf056c19616ef83a5",
+      "size": 196722
+    },
+    {
+      "path": "daily/spot-CITIC_L1.parquet",
+      "sha256": "0a6c6cd115a7d8c380920c76ef54edd13a97c847a82747dfefee9380b9e8aa5f",
+      "size": 569053
+    },
+    {
+      "path": "daily/spot-CITIC_L2.parquet",
+      "sha256": "2058c526655ef1dac34591e19a8f1d16980a554bc7ce5f9e8efcec9f841a1b30",
+      "size": 558933
+    },
+    {
+      "path": "daily/spot-CITIC_L3.parquet",
+      "sha256": "c073a6158b598aebcc3756c3d2a9b9b44392ac5f45058707857e2a77f03c6cab",
+      "size": 544122
+    },
+    {
+      "path": "daily/spot-CNI_L1_EW.parquet",
+      "sha256": "e8b391bf473b3140ac214547b321b25bf040f5c46862ac29ac4e090dc5cb468a",
+      "size": 468959
+    },
+    {
+      "path": "daily/spot-CNI_L2_EW.parquet",
+      "sha256": "349cc8f8abb34c11c465112238add17f51a49dac6957085613665b8aa9df17f5",
+      "size": 568667
+    },
+    {
+      "path": "daily/spot-CNI_L3_EW.parquet",
+      "sha256": "c2954ebf4a049658a65f9d5b91ca2939cd0fd0b556c57b2a1d98486a15b78877",
+      "size": 530312
+    },
+    {
+      "path": "daily/spot-CNI_L4_EW.parquet",
+      "sha256": "09c894b027883546a4998298c7c67db08341f0e9bed481d29acc5055af953224",
+      "size": 483326
+    },
+    {
+      "path": "daily/spot-CSI_L1.parquet",
+      "sha256": "228f416e6a1be0f54bdfb5bfd9b5e3a45c2d31baea348ffa3f885856766b4fd0",
+      "size": 229734
+    },
+    {
+      "path": "daily/spot-CSI_L2.parquet",
+      "sha256": "2b7efa4fcb91327974c20380169f990e5154155bd523fd42427d23c49f9e7daf",
+      "size": 605842
+    },
+    {
+      "path": "daily/spot-CSI_L3.parquet",
+      "sha256": "bb6df8fb55c54d97cd8fd1bb9716d8989110eea9190a218cfd9c5eca2bf904ac",
+      "size": 612392
+    },
+    {
+      "path": "daily/spot-CSI_L4.parquet",
+      "sha256": "185f61e8ffe212eaf6e21fce11b5844d9bb98b5bad1336cab7e3467773ca4062",
+      "size": 285112
+    },
+    {
+      "path": "daily/spot-CSRC_DIV_EW.parquet",
+      "sha256": "cf6f4e301b482d289e13cf4415e54f22cf80250c55aeee64022ba73aca1ddbb9",
+      "size": 409158
+    },
+    {
+      "path": "daily/spot-CSRC_L1_EW.parquet",
+      "sha256": "ef2a4f60382bd5525a2d38347249de88a3f55c32f862ade167c9d5b08278d8c5",
+      "size": 431291
+    },
+    {
+      "path": "daily/spot-SW_L1.parquet",
+      "sha256": "86f36e47119dec0f81e14aab48c3d333cdcb0e81b4b01e269fa41f0956218214",
+      "size": 523879
+    },
+    {
+      "path": "daily/spot-SW_L2.parquet",
+      "sha256": "4540d7ee03513210f6fdbee9bdc5f862adada542f72f6832ade5ad42ef77892e",
+      "size": 521683
+    },
+    {
+      "path": "daily/spot-SW_L3.parquet",
+      "sha256": "08898be04c741805681bad1ecf5c5a0f162ffacde04bdd7acca7285fa7f22c05",
+      "size": 521430
+    },
+    {
+      "path": "daily/spot-WICS_L1_EW.parquet",
+      "sha256": "16905cf3d473c3653c76d15f79ffe7a3964ddf9bcd08a045052f7ce33ac794e2",
+      "size": 100180
+    },
+    {
+      "path": "daily/spot-WICS_L2_EW.parquet",
+      "sha256": "30ec996737bbd3e77c7daf93574566863303f3bdd5db89472860e8e0205d7864",
+      "size": 107973
+    },
+    {
+      "path": "daily/spot-WICS_L3_EW.parquet",
+      "sha256": "8134e94fd3e77a89edc4ffecbfc38a0a244aa10ff09d44534f0cdb48603fc15a",
+      "size": 102897
+    },
+    {
+      "path": "daily/spot-WICS_L4_EW.parquet",
+      "sha256": "cc0a6e00872af0493184fcb55625d92a63c958a22f130c28dcdb113de5703e99",
+      "size": 107678
+    },
+    {
+      "path": "daily/spot-WIND_8.parquet",
+      "sha256": "7d57096a6e33634d4f1d977ee5ed6b7d3453bdf72d551ff5b490b2ef48d416f9",
+      "size": 245316
+    },
+    {
+      "path": "fixed_rule_intervals.csv",
+      "sha256": "bf7f491c452befd82170a3a942bcd2358f140f0cbabbe602d1fa76bff854fc2f",
+      "size": 6422
+    },
+    {
+      "path": "grid.csv",
+      "sha256": "ddc7050a6b1b528b9a97e51b86be79186d17821931a8572f00d77083fb8e0477",
+      "size": 1292570
+    },
+    {
+      "path": "insufficient_history.csv",
+      "sha256": "6f3e04a5026a5e55d81fcd187e108c93ace244c1ec7e23bca7e2ba42f7dc31b6",
+      "size": 9524
+    },
+    {
+      "path": "late_by_family.csv",
+      "sha256": "28a304cf047f353bf62c841497b8f1f529b690725304d0a382d89fe699178e45",
+      "size": 8560
+    },
+    {
+      "path": "rosters/CAPCO_DIV_EW.parquet",
+      "sha256": "3323b77909ef31eb331b37257dd63e23c449dcb8ffe0852843af5f3bd5ca6811",
+      "size": 14557
+    },
+    {
+      "path": "rosters/CAPCO_L1_EW.parquet",
+      "sha256": "3c4fea63ab32ecbca1827b22acc6fe78c41b1563358d5ed8d28b395b76111094",
+      "size": 12528
+    },
+    {
+      "path": "rosters/CAPCO_MFG_AUX_EW.parquet",
+      "sha256": "9e49fb6f83de961ef195ac68fe0b27cf0fd0dafb674a3d1b0bdd369f4f38e9ce",
+      "size": 9642
+    },
+    {
+      "path": "rosters/CITIC_L1.parquet",
+      "sha256": "168c2bc5ebd7467d92b696c4c31fe926c5f30666fd84835b28597ad7af471ce3",
+      "size": 62473
+    },
+    {
+      "path": "rosters/CITIC_L2.parquet",
+      "sha256": "36cf813a30380e77d2b3811db7cd3cf141b41dcfdc012d47701f1ea06b1a901b",
+      "size": 67225
+    },
+    {
+      "path": "rosters/CITIC_L3.parquet",
+      "sha256": "7332795a99418e1a4f6edc0c28dd73717f6b9696daf63260dc890a25a76bc659",
+      "size": 69616
+    },
+    {
+      "path": "rosters/CNI_L1_EW.parquet",
+      "sha256": "45f2311729b3ea8c95500e295a5676b032986b55a8625eb1f9d769a1536d311c",
+      "size": 27088
+    },
+    {
+      "path": "rosters/CNI_L2_EW.parquet",
+      "sha256": "e06aff56449fa2325016bf36b367168b60de71fb57e604fb59b9dcb2561914f2",
+      "size": 53972
+    },
+    {
+      "path": "rosters/CNI_L3_EW.parquet",
+      "sha256": "bb55d34fdbbd996d7fc67c3b7cc04fe0f3826594276f9d3d80e60916185edc01",
+      "size": 66366
+    },
+    {
+      "path": "rosters/CNI_L4_EW.parquet",
+      "sha256": "5067b5320284c168dfb121b0229912265618684b09ebd01617e6ae9b1fd9c2fe",
+      "size": 74285
+    },
+    {
+      "path": "rosters/CSI_L1.parquet",
+      "sha256": "26adcd74c18ca887490c61fc5d08a487d34c7051dba2beb5e6b556084d85e359",
+      "size": 12061
+    },
+    {
+      "path": "rosters/CSI_L2.parquet",
+      "sha256": "e8a46a6c53c3c4ecfcf7eab8e9f9d1604e82baca7cb7e32b504b3cfc2110e96a",
+      "size": 58062
+    },
+    {
+      "path": "rosters/CSI_L3.parquet",
+      "sha256": "8b9283e5242252e8f95bd33df8d7155230a1b25dc02cba64512db5d8f19fda23",
+      "size": 58827
+    },
+    {
+      "path": "rosters/CSI_L4.parquet",
+      "sha256": "589ed083a5b306e66cda150b51b17e4aa0df9459123a07f062a1bb1bab32266c",
+      "size": 11052
+    },
+    {
+      "path": "rosters/CSRC_DIV_EW.parquet",
+      "sha256": "15160622c2d0e6572f776fb5fc75282237a88d930b87405874a0ec93fc97b122",
+      "size": 38548
+    },
+    {
+      "path": "rosters/CSRC_L1_EW.parquet",
+      "sha256": "f99d26b0ab89a74c2a751ef4b432ca1e99f887c9fbd0fb333d3e93113063d398",
+      "size": 30927
+    },
+    {
+      "path": "rosters/SW_L1.parquet",
+      "sha256": "933ae67ae205bff3c5cf41e45c999658fefaab0f7b34c95e2cb876d6c34d59f2",
+      "size": 59644
+    },
+    {
+      "path": "rosters/SW_L2.parquet",
+      "sha256": "087088b203978d4430a50a62099e21da73c139b5fc2210c6d56331966b2a2c45",
+      "size": 67592
+    },
+    {
+      "path": "rosters/SW_L3.parquet",
+      "sha256": "cdb216618c6f6a2042f015a6c1043fc345516cd01fb809d42802ecc9d0921ccd",
+      "size": 70754
+    },
+    {
+      "path": "rosters/WICS_L1_EW.parquet",
+      "sha256": "ffa0f0ffbe14cae20ef9c4c177d52dcd0b841011456ca7f869ca844468eb5743",
+      "size": 7336
+    },
+    {
+      "path": "rosters/WICS_L2_EW.parquet",
+      "sha256": "bb4da191af0987dbdc1e6dfabf6d296bbd8fd4c92615a48fa8e1354eedb46adc",
+      "size": 9017
+    },
+    {
+      "path": "rosters/WICS_L3_EW.parquet",
+      "sha256": "789b1727307d6b1fda758552806d85dc3568c84df2bacd43cef0577d12e355fd",
+      "size": 9528
+    },
+    {
+      "path": "rosters/WICS_L4_EW.parquet",
+      "sha256": "c1d69507c9001eb836147cef74205a004c4a9f01fe0c7a9e165316c0ff018e7a",
+      "size": 9856
+    },
+    {
+      "path": "rosters/WIND_8.parquet",
+      "sha256": "eb155306e44e2ae3e612e1057c60e9d0d30992e7a5fd5607f23833ad92c6fc6e",
+      "size": 12177
+    }
+  ],
+  "input_manifest": {
+    "path": "manifest.json",
+    "sha256": "033b556d6a2295de2bf37f5fd2b5b6bdbaa7e48f5c97e803c44c064cbd21f1cf",
+    "size": 8368
+  },
+  "input_path": "/home/elfbob/claude-code/style_timing_signal/backtest/output/runs/20261209-industry-hierarchy-returns",
+  "scope": "tested delivered and reconstructible subsets"
+}

@@ -1,0 +1,55 @@
+{
+  "baseline_controls": 156,
+  "code": {
+    "path": "backtest/industry_hierarchy_review.py",
+    "sha256": "92c52228fe9b94b886f1bd1b09c1aeb8383453257e20793b7523dcbbd1a9640a",
+    "size": 6897
+  },
+  "files": [
+    {
+      "path": "conditional_market.csv",
+      "sha256": "79c7672351b13dce400abac834869fbdfd347dd11c2ceac6c14fcceeee1cd0e7",
+      "size": 15376
+    },
+    {
+      "path": "core_by_comparator.csv",
+      "sha256": "a9684ff94634adf7b83ddf938b3f9848807ec722c485c842274e92170eea5f3b",
+      "size": 336
+    },
+    {
+      "path": "core_by_level.csv",
+      "sha256": "45c9aacc91c7ac0d254c1da1365343ebe465a3bde79f2df091601382f2ff8fa7",
+      "size": 1747
+    },
+    {
+      "path": "core_by_lookback.csv",
+      "sha256": "9c7ff4edb5dc719b10481518ad22fc10c989448c7c8464b5d49e1d48844b57e9",
+      "size": 895
+    },
+    {
+      "path": "core_by_n.csv",
+      "sha256": "f5b53c686e175256b1aed81c70ee8a8956bc86d83b546fa89fcb78c2a011de8f",
+      "size": 1389
+    },
+    {
+      "path": "core_grid.png",
+      "sha256": "08139be405d9f2043722af09b12e39826abf87fb43e1680d651057b1bea8c8a1",
+      "size": 108572
+    },
+    {
+      "path": "fixed_and_early.csv",
+      "sha256": "5d70746b48050a3438fae4e8d6dee52c2805f97383cba686894f39a01537d686",
+      "size": 4183
+    },
+    {
+      "path": "forward_gap_intervals.csv",
+      "sha256": "8d239048630a823d1aeaf9b11b1a4726d52162b9e539ee739b85298152e76427",
+      "size": 1523
+    }
+  ],
+  "run": {
+    "path": "manifest.json",
+    "sha256": "4c4eef1565f8fc80aa3c8e4df4a1e330fbb70ab216fc8cb00437b44e622402d9",
+    "size": 14540
+  }
+}

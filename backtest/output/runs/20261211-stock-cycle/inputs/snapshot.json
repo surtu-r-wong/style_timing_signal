@@ -1,0 +1,11 @@
+{
+  "from": "2013-03-06",
+  "to": "2026-12-08",
+  "database_snapshot": "2026-12-11T14:54:08.623244+08:00",
+  "source": [
+    "stock_selector.stock_daily_price",
+    "stock_selector.stock_indicator",
+    "office cni_announced_members.csv.gz"
+  ],
+  "return": "positive volume/close/pre_close, close / pre_close - 1"
+}
