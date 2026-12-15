@@ -658,11 +658,44 @@ deploy/daily_signals/run_daily_signals.sh               # 不经 systemd 直接�
 | `STYLE_SIGNALS_TOPUP_TIMEOUT` | `900` | topup 模式：步骤 0 超时秒数 |
 | `STYLE_SIGNALS_NOTIFY_ARGS` | 空 | runner 与告警器都透传给 `notify_wechat.py`，如 `--dry-run`（只打印不发、不写状态文件）。告警器是另一个单元，在主 service 里设的值传不到它 |
 
+## ThinkPad 本地备份与恢复
+
+本机备份由项目维护人保管，统一放在仓外的
+`/home/elfbob/claude-code/deploy_backups/style_timing_signal/`（目录权限 `0700`）。
+新批次用日期加用途或请求编号命名，保留相对目录结构，另存一份以批次目录为基准的
+`<批次名>.sha256`。不覆盖同名批次，不把备份或已安装的服务配置提交到 Git。
+运行前确认工作目录与输出位置，不在 Home 顶层或其隐藏路径堆放项目文件。
+
+2026-08-12 首次补跑前的八份 CSV 在 `CC-HOME-20261215-04/2026-08-12-pre-backfill/output/`。
+下面的命令先核对四批材料的总清单和该批原清单，再将旧输出恢复到独立临时目录，供历史比对。
+该快照只覆盖当时的信号，不能直接覆盖本机 `output/` 镜像或生产状态。
+
+```bash
+(
+  set -eu
+  umask 077
+  cd /home/elfbob/claude-code/deploy_backups/style_timing_signal/CC-HOME-20261215-04
+  sha256sum --strict --quiet -c ../CC-HOME-20261215-04.sha256
+  cd 2026-08-12-pre-backfill
+  sha256sum --strict --quiet -c SHA256SUMS.txt
+  restore=$(mktemp -d /tmp/style-timing-restore.XXXXXXXX)
+  cp -R output SHA256SUMS.txt "$restore/"
+  cd "$restore"
+  sha256sum --strict --quiet -c SHA256SUMS.txt
+  printf '恢复副本位于 %s\n' "$restore"
+)
+```
+
+恢复、迁移或清理前复核清单和替代副本。唯一副本、仍需追溯的历史和回退证据继续保留，
+不按日期自动删除。四批材料的复查条件见
+`docs/requests/2026-12-15-computer-control-thinkpad-home-hygiene-reply.md`。
+删除、生产恢复及共享库操作需另行授权。
+
 ## 历史零篡改
 
 因为是全量重算覆写，每次运行都可以用 `git diff --stat output/` 直接验证：正常情况下
 只应看到尾部新增行，历史段字节不变。补跑/改动前建议先备份各信号线 CSV 与
-`output/recommended/`（2026-08-12 首次补跑的备份在 `~/backups/style_timing_signal/`）。
+`output/recommended/`，备份位置与校验步骤见上节。
 
 **一个例外必须知道：补一个中间缺口会合法修订缺口之后那些行的值。** 各信号线都是
 滚动窗口（citic40d 40 日 z、equal_weight 20 日 lookback×40 日 z、slope20 20 日斜率×120 日 z、
